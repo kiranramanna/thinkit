@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-11-28T14:06:32Z",
+  "last_pruned_ts": "2026-11-29T03:05:36Z",
   "published_urls": {
     "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate": {
       "published_at": "2026-11-22T14:12:59Z",
@@ -11,10 +11,10 @@
       "source": "hn",
       "source_id": "50620328"
     },
-    "https://arxiv.org/abs/2611.23835": {
-      "published_at": "2026-11-22T03:05:29Z",
+    "https://arxiv.org/abs/2611.21056": {
+      "published_at": "2026-11-29T03:05:36Z",
       "source": "hf-papers",
-      "source_id": "2611.23835"
+      "source_id": "2611.21056"
     },
     "https://arxiv.org/abs/2611.25773": {
       "published_at": "2026-11-23T03:05:36Z",
@@ -101,6 +101,11 @@
       "source": "hn",
       "source_id": "50611402"
     },
+    "https://malspark.com/blog/malicious-gguf-models-hugging-face": {
+      "published_at": "2026-11-29T03:05:36Z",
+      "source": "hn",
+      "source_id": "50676752"
+    },
     "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you": {
       "published_at": "2026-11-24T14:05:19Z",
       "source": "hn",
@@ -125,11 +130,6 @@
       "published_at": "2026-11-25T14:06:02Z",
       "source": "hn",
       "source_id": "50637686"
-    },
-    "https://www.pandex.io/": {
-      "published_at": "2026-11-22T03:05:29Z",
-      "source": "hn",
-      "source_id": "50593481"
     },
     "https://xinyadu.github.io/blog/claude-code-sabotage.html": {
       "published_at": "2026-11-28T14:06:32Z",
@@ -4660,6 +4660,28 @@
       ],
       "ts": "2026-11-28T14:06:32Z",
       "window": "morning"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 42,
+      "eligible_per_source": {
+        "hf-papers": 15,
+        "hn": 24,
+        "lobsters": 3
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": []
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2611.21056",
+        "hn-50676752"
+      ],
+      "ts": "2026-11-29T03:05:36Z",
+      "window": "evening"
     }
   ]
 }
