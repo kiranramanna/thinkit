@@ -1,11 +1,6 @@
 {
-  "last_pruned_ts": "2026-11-29T03:05:36Z",
+  "last_pruned_ts": "2026-11-29T14:05:36Z",
   "published_urls": {
-    "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate": {
-      "published_at": "2026-11-22T14:12:59Z",
-      "source": "lobsters",
-      "source_id": "32rhzb"
-    },
     "https://arxiv.org/abs/2602.20031": {
       "published_at": "2026-11-24T03:05:05Z",
       "source": "hn",
@@ -21,11 +16,6 @@
       "source": "hf-papers",
       "source_id": "2611.25773"
     },
-    "https://arxiv.org/abs/2611.26286": {
-      "published_at": "2026-11-22T14:12:59Z",
-      "source": "hf-papers",
-      "source_id": "2611.26286"
-    },
     "https://arxiv.org/abs/2611.27376": {
       "published_at": "2026-11-24T14:05:19Z",
       "source": "hf-papers",
@@ -36,10 +26,20 @@
       "source": "hf-papers",
       "source_id": "2611.27973"
     },
+    "https://arxiv.org/abs/2611.28231": {
+      "published_at": "2026-11-29T14:05:36Z",
+      "source": "hf-papers",
+      "source_id": "2611.28231"
+    },
     "https://arxiv.org/abs/2611.28244": {
       "published_at": "2026-11-27T03:04:46Z",
       "source": "hf-papers",
       "source_id": "2611.28244"
+    },
+    "https://arxiv.org/abs/2611.30483": {
+      "published_at": "2026-11-29T14:05:36Z",
+      "source": "hf-papers",
+      "source_id": "2611.30483"
     },
     "https://arxiv.org/abs/2611.30494": {
       "published_at": "2026-11-28T14:06:32Z",
@@ -4682,6 +4682,29 @@
       ],
       "ts": "2026-11-29T03:05:36Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 45,
+      "eligible_per_source": {
+        "hf-papers": 19,
+        "hn": 23,
+        "lobsters": 3
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": []
+      },
+      "posts_written": 2,
+      "research_failed": [],
+      "selected": [
+        "hf-papers-2611.30483",
+        "hf-papers-2611.28231"
+      ],
+      "ts": "2026-11-29T14:05:36Z",
+      "window": "morning"
     }
   ]
 }
