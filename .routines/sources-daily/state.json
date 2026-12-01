@@ -1,15 +1,10 @@
 {
-  "last_pruned_ts": "2026-12-01T03:10:28Z",
+  "last_pruned_ts": "2026-12-01T14:05:36Z",
   "published_urls": {
     "https://arxiv.org/abs/2611.21056": {
       "published_at": "2026-11-29T03:05:36Z",
       "source": "hf-papers",
       "source_id": "2611.21056"
-    },
-    "https://arxiv.org/abs/2611.27376": {
-      "published_at": "2026-11-24T14:05:19Z",
-      "source": "hf-papers",
-      "source_id": "2611.27376"
     },
     "https://arxiv.org/abs/2611.28231": {
       "published_at": "2026-11-29T14:05:36Z",
@@ -91,6 +86,16 @@
       "source": "hf-papers",
       "source_id": "2611.37957"
     },
+    "https://arxiv.org/abs/2611.39795": {
+      "published_at": "2026-12-01T14:05:36Z",
+      "source": "hf-papers",
+      "source_id": "2611.39795"
+    },
+    "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy": {
+      "published_at": "2026-12-01T14:05:36Z",
+      "source": "hn",
+      "source_id": "50703563"
+    },
     "https://commandcode.ai/moat": {
       "published_at": "2026-11-26T14:05:37Z",
       "source": "hn",
@@ -105,11 +110,6 @@
       "published_at": "2026-11-29T03:05:36Z",
       "source": "hn",
       "source_id": "50676752"
-    },
-    "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you": {
-      "published_at": "2026-11-24T14:05:19Z",
-      "source": "hn",
-      "source_id": "50627340"
     },
     "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses": {
       "published_at": "2026-12-01T03:10:28Z",
@@ -4772,6 +4772,30 @@
       ],
       "ts": "2026-12-01T03:10:28Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 52,
+      "eligible_per_source": {
+        "hf-papers": 25,
+        "hn": 25,
+        "lobsters": 2
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": []
+      },
+      "notes": "hf-papers adapter failed on first fetch (transient), recovered on retry; both selected items had <2 usable citations so reaction paragraph omitted by policy",
+      "posts_written": 2,
+      "research_failed": [],
+      "selected": [
+        "hn-50703563",
+        "hf-papers-2611.39795"
+      ],
+      "ts": "2026-12-01T14:05:36Z",
+      "window": "morning"
     }
   ]
 }
