@@ -63,6 +63,23 @@ entries:
       Turns 'don't grow the window' into 'don't just summarize what you
       keep, either.'
 
+  - date: 2026-11-28
+    kind: post
+    post: the-ceiling-on-letting-llms-engineer-their-own-context
+    why: >
+      Marks the limit of the case: even when the LLM engineers its own
+      context there is a ceiling — a caution the thread needed before
+      trusting self-managed context.
+
+  - date: 2026-12-02
+    kind: post
+    post: letting-the-agent-manage-its-own-context-window
+    why: >
+      Self-Context makes compaction reversible with fold/unfold plus an
+      editable working graph, a direct answer to the thread's recurring
+      complaint that irreversible compaction throws away the finding you
+      need later.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.
