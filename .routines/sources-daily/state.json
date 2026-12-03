@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-03T03:13:37Z",
+  "last_pruned_ts": "2026-12-03T14:05:24Z",
   "published_urls": {
     "https://arxiv.org/abs/2611.21056": {
       "published_at": "2026-11-29T03:05:36Z",
@@ -41,11 +41,6 @@
       "source": "hf-papers",
       "source_id": "2611.33307"
     },
-    "https://arxiv.org/abs/2611.34147": {
-      "published_at": "2026-11-26T14:05:37Z",
-      "source": "hf-papers",
-      "source_id": "2611.34147"
-    },
     "https://arxiv.org/abs/2611.34232": {
       "published_at": "2026-11-27T14:06:00Z",
       "source": "hf-papers",
@@ -65,6 +60,11 @@
       "published_at": "2026-11-30T14:11:38Z",
       "source": "hf-papers",
       "source_id": "2611.34920"
+    },
+    "https://arxiv.org/abs/2611.36706": {
+      "published_at": "2026-12-03T14:05:24Z",
+      "source": "hf-papers",
+      "source_id": "2611.36706"
     },
     "https://arxiv.org/abs/2611.37957": {
       "published_at": "2026-12-01T03:10:28Z",
@@ -106,11 +106,6 @@
       "source": "hn",
       "source_id": "50703563"
     },
-    "https://commandcode.ai/moat": {
-      "published_at": "2026-11-26T14:05:37Z",
-      "source": "hn",
-      "source_id": "50652184"
-    },
     "https://github.com/convex/convex-backend-skill/issues/64": {
       "published_at": "2026-11-28T03:05:31Z",
       "source": "hn",
@@ -130,6 +125,11 @@
       "published_at": "2026-11-27T03:04:46Z",
       "source": "hn",
       "source_id": "50653477"
+    },
+    "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf": {
+      "published_at": "2026-12-03T14:05:24Z",
+      "source": "hn",
+      "source_id": "50740535"
     },
     "https://www.requesty.ai/blog/claude-5-minute-prompt-cache": {
       "published_at": "2026-12-02T03:05:19Z",
@@ -4867,6 +4867,30 @@
       ],
       "ts": "2026-12-03T03:13:37Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 51,
+      "eligible_per_source": {
+        "hf-papers": 23,
+        "hn": 24,
+        "lobsters": 4
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": [
+          "agent-guardrails-as-code (+1)"
+        ]
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2611.36706",
+        "hn-50740535"
+      ],
+      "ts": "2026-12-03T14:05:24Z",
+      "window": "morning"
     }
   ]
 }

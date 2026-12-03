@@ -73,6 +73,18 @@ entries:
       policy on any branch and holds the certified plan across turns. 'A
       program, not a judge' extended from the call to the sequence.
 
+  - date: 2026-12-03
+    kind: post
+    post: agent-harnesses-should-borrow-ebpfs-verifier-trick
+    why: >
+      Pushes the thread up a level: from individual tool checks to the
+      whole harness policy surface, with a Z3 verifier proving each
+      agent-written policy safe before it loads, the way eBPF gates
+      kernel programs. Also names the trap the thread had been circling
+      — letting the agent rewrite its own guardrails passes crash
+      rollback, regression tests, and an LLM reviewer and still breaks
+      enforcement.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.
