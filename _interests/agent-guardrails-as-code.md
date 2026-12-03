@@ -62,6 +62,17 @@ entries:
       invented value can't be formed at all — zero fabricated content
       versus 5.5–19.7% for local LLM agents.
 
+  - date: 2026-12-03
+    kind: post
+    post: every-tool-call-was-legal-the-retry-billed-twice
+    why: >
+      Pushes the thread from certifying a single tool call to certifying
+      a whole multi-step recovery plan. Each call here is individually
+      policy-compliant, yet the authorized retry after a timeout double-
+      charges; so the guardrail now rejects any plan that can violate
+      policy on any branch and holds the certified plan across turns. 'A
+      program, not a judge' extended from the call to the sequence.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.

@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-02T14:05:44Z",
+  "last_pruned_ts": "2026-12-03T03:13:37Z",
   "published_urls": {
     "https://arxiv.org/abs/2611.21056": {
       "published_at": "2026-11-29T03:05:36Z",
@@ -35,11 +35,6 @@
       "published_at": "2026-11-30T14:11:38Z",
       "source": "hf-papers",
       "source_id": "2611.32660"
-    },
-    "https://arxiv.org/abs/2611.32884": {
-      "published_at": "2026-11-26T03:05:24Z",
-      "source": "hf-papers",
-      "source_id": "2611.32884"
     },
     "https://arxiv.org/abs/2611.33307": {
       "published_at": "2026-11-28T03:05:31Z",
@@ -86,10 +81,20 @@
       "source": "hf-papers",
       "source_id": "2611.41434"
     },
+    "https://arxiv.org/abs/2612.00565": {
+      "published_at": "2026-12-03T03:13:37Z",
+      "source": "hf-papers",
+      "source_id": "2612.00565"
+    },
     "https://arxiv.org/abs/2612.01681": {
       "published_at": "2026-12-02T14:05:44Z",
       "source": "hf-papers",
       "source_id": "2612.01681"
+    },
+    "https://arxiv.org/abs/2612.02431": {
+      "published_at": "2026-12-03T03:13:37Z",
+      "source": "hf-papers",
+      "source_id": "2612.02431"
     },
     "https://arxiv.org/abs/2612.02442": {
       "published_at": "2026-12-02T14:05:44Z",
@@ -125,11 +130,6 @@
       "published_at": "2026-11-27T03:04:46Z",
       "source": "hn",
       "source_id": "50653477"
-    },
-    "https://www.kalzumeus.com/2026/11/25/multiagent-coding-is-the-future": {
-      "published_at": "2026-11-26T03:05:24Z",
-      "source": "hn",
-      "source_id": "50645541"
     },
     "https://www.requesty.ai/blog/claude-5-minute-prompt-cache": {
       "published_at": "2026-12-02T03:05:19Z",
@@ -4843,6 +4843,30 @@
       ],
       "ts": "2026-12-02T14:05:44Z",
       "window": "morning"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 48,
+      "eligible_per_source": {
+        "hf-papers": 18,
+        "hn": 27,
+        "lobsters": 3
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": [
+          "agent-guardrails-as-code (+1)"
+        ]
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.00565",
+        "hf-papers-2612.02431"
+      ],
+      "ts": "2026-12-03T03:13:37Z",
+      "window": "evening"
     }
   ]
 }
