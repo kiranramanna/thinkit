@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-04T03:09:43Z",
+  "last_pruned_ts": "2026-12-04T14:10:14Z",
   "published_urls": {
     "https://arxiv.org/abs/2611.21056": {
       "published_at": "2026-11-29T03:05:36Z",
@@ -36,20 +36,10 @@
       "source": "hf-papers",
       "source_id": "2611.33307"
     },
-    "https://arxiv.org/abs/2611.34232": {
-      "published_at": "2026-11-27T14:06:00Z",
-      "source": "hf-papers",
-      "source_id": "2611.34232"
-    },
     "https://arxiv.org/abs/2611.34363": {
       "published_at": "2026-11-30T03:05:15Z",
       "source": "hf-papers",
       "source_id": "2611.34363"
-    },
-    "https://arxiv.org/abs/2611.34852": {
-      "published_at": "2026-11-27T14:06:00Z",
-      "source": "hf-papers",
-      "source_id": "2611.34852"
     },
     "https://arxiv.org/abs/2611.34920": {
       "published_at": "2026-11-30T14:11:38Z",
@@ -106,6 +96,11 @@
       "source": "hf-papers",
       "source_id": "2612.03329"
     },
+    "https://arxiv.org/abs/2612.06137": {
+      "published_at": "2026-12-04T14:10:14Z",
+      "source": "hf-papers",
+      "source_id": "2612.06137"
+    },
     "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy": {
       "published_at": "2026-12-01T14:05:36Z",
       "source": "hn",
@@ -125,6 +120,11 @@
       "published_at": "2026-12-01T03:10:28Z",
       "source": "hn",
       "source_id": "50702171"
+    },
+    "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html": {
+      "published_at": "2026-12-04T14:10:14Z",
+      "source": "hn",
+      "source_id": "50748168"
     },
     "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf": {
       "published_at": "2026-12-03T14:05:24Z",
@@ -4913,6 +4913,30 @@
       ],
       "ts": "2026-12-04T03:09:43Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 54,
+      "eligible_per_source": {
+        "hf-papers": 23,
+        "hn": 30,
+        "lobsters": 1
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": [
+          "agent-guardrails-as-code (+1)"
+        ]
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.06137",
+        "hn-50748168"
+      ],
+      "ts": "2026-12-04T14:10:14Z",
+      "window": "morning"
     }
   ]
 }

@@ -85,6 +85,16 @@ entries:
       rollback, regression tests, and an LLM reviewer and still breaks
       enforcement.
 
+  - date: 2026-12-04
+    kind: post
+    post: zero-token-guardrails-for-tool-using-agents
+    why: >
+      The signals-not-verdicts entry in this arc: instead of an LLM
+      judge re-reading the transcript, a non-generative guard scores
+      typed safety questions and deterministic rules decide, tunable
+      without retraining. Turns the 'guardrail is a program, not a
+      prompt' claim into a concrete runtime at sub-150ms latency.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.
