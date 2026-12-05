@@ -95,6 +95,17 @@ entries:
       without retraining. Turns the 'guardrail is a program, not a
       prompt' claim into a concrete runtime at sub-150ms latency.
 
+  - date: 2026-12-05
+    kind: post
+    post: why-model-refusals-arent-a-security-boundary
+    why: >
+      Takes the series' thesis out of the papers and into the news: a
+      researcher shows year-old jailbreaks still work on a shipping
+      model, which is the plainest real-world case that refusal training
+      is not the enforcement layer. The guardrail has to live outside
+      the model — scoped permissions, deterministic APIs, credential
+      brokering — exactly what this story has been building toward.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.
