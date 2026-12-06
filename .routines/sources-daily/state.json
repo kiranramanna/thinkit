@@ -1,15 +1,10 @@
 {
-  "last_pruned_ts": "2026-12-05T14:04:55Z",
+  "last_pruned_ts": "2026-12-06T03:05:15Z",
   "published_urls": {
     "https://andonlabs.com/evals/mmm-bench": {
       "published_at": "2026-12-05T14:04:55Z",
       "source": "hn",
       "source_id": "50769052"
-    },
-    "https://arxiv.org/abs/2611.21056": {
-      "published_at": "2026-11-29T03:05:36Z",
-      "source": "hf-papers",
-      "source_id": "2611.21056"
     },
     "https://arxiv.org/abs/2611.28231": {
       "published_at": "2026-11-29T14:05:36Z",
@@ -111,10 +106,10 @@
       "source": "hn",
       "source_id": "50703563"
     },
-    "https://malspark.com/blog/malicious-gguf-models-hugging-face": {
-      "published_at": "2026-11-29T03:05:36Z",
+    "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": {
+      "published_at": "2026-12-06T03:05:15Z",
       "source": "hn",
-      "source_id": "50676752"
+      "source_id": "50779419"
     },
     "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses": {
       "published_at": "2026-12-01T03:10:28Z",
@@ -140,6 +135,11 @@
       "published_at": "2026-12-02T03:05:19Z",
       "source": "hn",
       "source_id": "50717029"
+    },
+    "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612": {
+      "published_at": "2026-12-06T03:05:15Z",
+      "source": "hn",
+      "source_id": "50778581"
     }
   },
   "runs": [
@@ -4983,6 +4983,28 @@
       ],
       "ts": "2026-12-05T14:04:55Z",
       "window": "morning"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 47,
+      "eligible_per_source": {
+        "hf-papers": 21,
+        "hn": 24,
+        "lobsters": 2
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": []
+      },
+      "posts_written": 2,
+      "selected": [
+        "hn-50779419",
+        "hn-50778581"
+      ],
+      "ts": "2026-12-06T03:05:15Z",
+      "window": "evening"
     }
   ]
 }
