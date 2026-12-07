@@ -1,20 +1,10 @@
 {
-  "last_pruned_ts": "2026-12-07T03:05:07Z",
+  "last_pruned_ts": "2026-12-07T14:04:58Z",
   "published_urls": {
     "https://andonlabs.com/evals/mmm-bench": {
       "published_at": "2026-12-05T14:04:55Z",
       "source": "hn",
       "source_id": "50769052"
-    },
-    "https://arxiv.org/abs/2611.32660": {
-      "published_at": "2026-11-30T14:11:38Z",
-      "source": "hf-papers",
-      "source_id": "2611.32660"
-    },
-    "https://arxiv.org/abs/2611.34920": {
-      "published_at": "2026-11-30T14:11:38Z",
-      "source": "hf-papers",
-      "source_id": "2611.34920"
     },
     "https://arxiv.org/abs/2611.36706": {
       "published_at": "2026-12-03T14:05:24Z",
@@ -71,6 +61,11 @@
       "source": "hf-papers",
       "source_id": "2612.04123"
     },
+    "https://arxiv.org/abs/2612.04464": {
+      "published_at": "2026-12-07T14:04:58Z",
+      "source": "hf-papers",
+      "source_id": "2612.04464"
+    },
     "https://arxiv.org/abs/2612.04874": {
       "published_at": "2026-12-05T03:04:57Z",
       "source": "hf-papers",
@@ -85,6 +80,11 @@
       "published_at": "2026-12-06T14:05:24Z",
       "source": "hf-papers",
       "source_id": "2612.06254"
+    },
+    "https://arxiv.org/abs/2612.06851": {
+      "published_at": "2026-12-07T14:04:58Z",
+      "source": "hf-papers",
+      "source_id": "2612.06851"
     },
     "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy": {
       "published_at": "2026-12-01T14:05:36Z",
@@ -5052,6 +5052,31 @@
       ],
       "ts": "2026-12-07T03:05:07Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 61,
+      "eligible_per_source": {
+        "hf-papers": 30,
+        "hn": 28,
+        "lobsters": 3
+      },
+      "interests": {
+        "created": [
+          "grading-agents-on-behavior-not-the-answer (8)"
+        ],
+        "rejected": 0,
+        "status": "ran",
+        "updated": []
+      },
+      "posts_written": 2,
+      "research_failed": [],
+      "selected": [
+        "hf-papers-2612.04464",
+        "hf-papers-2612.06851"
+      ],
+      "ts": "2026-12-07T14:04:58Z",
+      "window": "morning"
     }
   ]
 }

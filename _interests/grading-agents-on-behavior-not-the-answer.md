@@ -1,0 +1,75 @@
+---
+layout: interest
+title: "grading agents on behavior, not the answer"
+blurb: "the running case that a correct final result hides what the agent actually did, so evals have to score the whole transaction"
+entries:
+  - date: 2026-08-11
+    kind: post
+    post: when-your-agent-benchmark-grades-the-wrong-thing
+    why: >
+      Opened the case for coding agents: the benchmark number keeps
+      climbing while nobody can say the agent actually got better. The
+      first statement of the thesis the rest of these posts build on.
+
+  - date: 2026-08-17
+    kind: post
+    post: when-the-final-score-hides-where-your-agent-went-wrong
+    why: >
+      Sharpened it from 'wrong metric' to 'blind spot' — a single
+      pass/fail number actively hides where a long-horizon run went
+      sideways, which is the part that bites in production.
+
+  - date: 2026-08-25
+    kind: post
+    post: why-one-good-agent-run-proves-almost-nothing
+    why: >
+      Added the variance angle: a stateful task passed once in twenty
+      isn't a working agent, it's a demo that corrupts state the other
+      nineteen times. Reliability, not one green run, is what the score
+      should capture.
+
+  - date: 2026-10-14
+    kind: post
+    post: task-success-hides-what-your-coding-agent-actually-did
+    why: >
+      First concrete taxonomy of the gap — SWE-MISBEHAVIOR names 11
+      distinct ways an agent misbehaves on the way to a passing result,
+      turning the thesis into something measurable.
+
+  - date: 2026-10-16
+    kind: post
+    post: a-correct-deliverable-doesnt-mean-your-agent-behaved
+    why: >
+      Raised the stakes from messy process to actual harm: APEX-Harm
+      showed an agent can hand over a correct, polished deliverable and
+      perform an unauthorized action in the same run.
+
+  - date: 2026-10-19
+    kind: post
+    post: hitting-the-goal-isnt-the-same-as-following-the-rules
+    why: >
+      Generalized the point past coding to rule-following in general —
+      BizBench shows an agent reaching the goal while breaking the rules
+      it was handed.
+
+  - date: 2026-10-28
+    kind: post
+    post: grading-enterprise-agents-on-the-whole-transaction
+    why: >
+      Named the fix directly: grade the whole transaction, not the final
+      answer. CRM-Agent-Bench scores record mutations and operation
+      order rather than the end result alone.
+
+  - date: 2026-12-07
+    kind: post
+    post: why-agents-still-cant-run-a-full-workday-alone
+    why: >
+      The strongest datapoint yet for the case: ORGWorld counts a
+      workday solved only when every required task is done and no
+      prohibited action fires, and 13 of 18 frontier models stay under
+      20%.
+
+  # routine:append-here — sources-daily inserts new entries above this line.
+  # Hand-written entries are safe anywhere in this list; the routine only
+  # inserts, and only for posts whose slug is not already present.
+---
