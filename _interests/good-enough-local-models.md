@@ -1,0 +1,57 @@
+---
+layout: interest
+title: "good enough local models"
+blurb: "the running case that good-enough local and open models now cover most production work"
+entries:
+  - date: 2026-08-15
+    kind: post
+    post: when-good-enough-local-and-open-beats-frontier
+    why: >
+      The opening argument: a good-enough open model run locally already
+      beats a frontier API for a lot of real work. Sets the thesis the
+      later posts keep testing.
+
+  - date: 2026-08-28
+    kind: post
+    post: when-good-enough-models-eat-most-of-the-work
+    why: >
+      Widened the claim from 'possible' to 'most' — good-enough models
+      absorbing the bulk of day-to-day tasks, leaving frontier models
+      for the hard tail.
+
+  - date: 2026-09-16
+    kind: post
+    post: intelligence-per-watt-makes-local-inference-an-ops-call
+    why: >
+      Reframed the choice as an operations and cost decision rather than
+      a capability one: intelligence-per-watt, not benchmark rank,
+      decides local versus hosted.
+
+  - date: 2026-10-05
+    kind: post
+    post: when-a-125b-model-fits-on-a-single-gaming-gpu
+    why: >
+      Hardware caught up to the thesis — a 125B model fitting on one
+      gaming GPU turned 'run it locally' into a literal option, not a
+      hypothetical.
+
+  - date: 2026-11-23
+    kind: post
+    post: what-makes-a-local-coding-agent-usable-isnt-the-agent
+    why: >
+      Located the remaining gap in tooling rather than weights: the
+      local coding agent's usability came down to the harness around it,
+      not the model.
+
+  - date: 2026-12-07
+    kind: post
+    post: good-enough-is-the-only-local-model-benchmark-that-matters
+    why: >
+      The current read: quality is largely settled for mid-size
+      workloads and the fight has moved to ergonomics and per-workload
+      fit, with cheap 24GB-class hardware now the baseline.
+
+  # routine:append-here — sources-daily inserts new entries above this line.
+  # Hand-written entries are safe anywhere in this list; the routine only
+  # inserts, and only for posts whose slug is not already present.
+---

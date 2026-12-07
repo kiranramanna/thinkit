@@ -1,25 +1,15 @@
 {
-  "last_pruned_ts": "2026-12-06T14:05:24Z",
+  "last_pruned_ts": "2026-12-07T03:05:07Z",
   "published_urls": {
     "https://andonlabs.com/evals/mmm-bench": {
       "published_at": "2026-12-05T14:04:55Z",
       "source": "hn",
       "source_id": "50769052"
     },
-    "https://arxiv.org/abs/2611.31619": {
-      "published_at": "2026-11-30T03:05:15Z",
-      "source": "hf-papers",
-      "source_id": "2611.31619"
-    },
     "https://arxiv.org/abs/2611.32660": {
       "published_at": "2026-11-30T14:11:38Z",
       "source": "hf-papers",
       "source_id": "2611.32660"
-    },
-    "https://arxiv.org/abs/2611.34363": {
-      "published_at": "2026-11-30T03:05:15Z",
-      "source": "hf-papers",
-      "source_id": "2611.34363"
     },
     "https://arxiv.org/abs/2611.34920": {
       "published_at": "2026-11-30T14:11:38Z",
@@ -126,10 +116,20 @@
       "source": "hn",
       "source_id": "50764475"
     },
+    "https://twitter.com/rohanpaul_ai/status/2128994665320079536": {
+      "published_at": "2026-12-07T03:05:07Z",
+      "source": "hn",
+      "source_id": "50788570"
+    },
     "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf": {
       "published_at": "2026-12-03T14:05:24Z",
       "source": "hn",
       "source_id": "50740535"
+    },
+    "https://www.potluria.com/blog/local-models-are-good-enough-now": {
+      "published_at": "2026-12-07T03:05:07Z",
+      "source": "hn",
+      "source_id": "50783316"
     },
     "https://www.requesty.ai/blog/claude-5-minute-prompt-cache": {
       "published_at": "2026-12-02T03:05:19Z",
@@ -5027,6 +5027,31 @@
       ],
       "ts": "2026-12-06T14:05:24Z",
       "window": "morning"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 48,
+      "eligible_per_source": {
+        "hf-papers": 20,
+        "hn": 25,
+        "lobsters": 3
+      },
+      "interests": {
+        "created": [
+          "good-enough-local-models (6)"
+        ],
+        "rejected": 0,
+        "status": "ran",
+        "updated": []
+      },
+      "posts_written": 2,
+      "research_failed": [],
+      "selected": [
+        "hn-50788570",
+        "hn-50783316"
+      ],
+      "ts": "2026-12-07T03:05:07Z",
+      "window": "evening"
     }
   ]
 }
