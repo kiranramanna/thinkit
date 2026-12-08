@@ -69,6 +69,15 @@ entries:
       prohibited action fires, and 13 of 18 frontier models stay under
       20%.
 
+  - date: 2026-12-08
+    kind: post
+    post: why-answer-only-grading-flatters-browser-agents
+    why: >
+      Brings the thread to browser agents with a hard number: answer-
+      only grading overstates strict success by 18-33 points versus
+      trajectory grading, and the agent harness itself swings results
+      nearly 20 points.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.
