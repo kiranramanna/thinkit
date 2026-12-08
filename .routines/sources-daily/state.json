@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-08T03:10:03Z",
+  "last_pruned_ts": "2026-12-08T14:09:02Z",
   "published_urls": {
     "https://andonlabs.com/evals/mmm-bench": {
       "published_at": "2026-12-05T14:04:55Z",
@@ -10,11 +10,6 @@
       "published_at": "2026-12-03T14:05:24Z",
       "source": "hf-papers",
       "source_id": "2611.36706"
-    },
-    "https://arxiv.org/abs/2611.39795": {
-      "published_at": "2026-12-01T14:05:36Z",
-      "source": "hf-papers",
-      "source_id": "2611.39795"
     },
     "https://arxiv.org/abs/2611.41434": {
       "published_at": "2026-12-02T03:05:19Z",
@@ -91,10 +86,15 @@
       "source": "hf-papers",
       "source_id": "2612.07331"
     },
-    "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy": {
-      "published_at": "2026-12-01T14:05:36Z",
-      "source": "hn",
-      "source_id": "50703563"
+    "https://arxiv.org/abs/2612.07500": {
+      "published_at": "2026-12-08T14:09:02Z",
+      "source": "hf-papers",
+      "source_id": "2612.07500"
+    },
+    "https://arxiv.org/abs/2612.10884": {
+      "published_at": "2026-12-08T14:09:02Z",
+      "source": "hf-papers",
+      "source_id": "2612.10884"
     },
     "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": {
       "published_at": "2026-12-06T03:05:15Z",
@@ -5101,6 +5101,31 @@
       ],
       "ts": "2026-12-08T03:10:03Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 58,
+      "eligible_per_source": {
+        "hf-papers": 30,
+        "hn": 26,
+        "lobsters": 2
+      },
+      "interests": {
+        "created": [
+          "agent-memory-is-overrated (6)"
+        ],
+        "rejected": 0,
+        "status": "ran",
+        "updated": []
+      },
+      "posts_written": 2,
+      "research_failed": [],
+      "selected": [
+        "hf-papers-2612.10884",
+        "hf-papers-2612.07500"
+      ],
+      "ts": "2026-12-08T14:09:02Z",
+      "window": "morning"
     }
   ]
 }
