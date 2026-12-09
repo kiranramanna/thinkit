@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-09T03:05:14Z",
+  "last_pruned_ts": "2026-12-09T14:09:24Z",
   "published_urls": {
     "https://andonlabs.com/evals/mmm-bench": {
       "published_at": "2026-12-05T14:04:55Z",
@@ -16,11 +16,6 @@
       "source": "hf-papers",
       "source_id": "2612.00565"
     },
-    "https://arxiv.org/abs/2612.01681": {
-      "published_at": "2026-12-02T14:05:44Z",
-      "source": "hf-papers",
-      "source_id": "2612.01681"
-    },
     "https://arxiv.org/abs/2612.02298": {
       "published_at": "2026-12-08T03:10:03Z",
       "source": "hf-papers",
@@ -30,11 +25,6 @@
       "published_at": "2026-12-03T03:13:37Z",
       "source": "hf-papers",
       "source_id": "2612.02431"
-    },
-    "https://arxiv.org/abs/2612.02442": {
-      "published_at": "2026-12-02T14:05:44Z",
-      "source": "hf-papers",
-      "source_id": "2612.02442"
     },
     "https://arxiv.org/abs/2612.02821": {
       "published_at": "2026-12-04T03:09:43Z",
@@ -60,6 +50,11 @@
       "published_at": "2026-12-05T03:04:57Z",
       "source": "hf-papers",
       "source_id": "2612.04874"
+    },
+    "https://arxiv.org/abs/2612.05657": {
+      "published_at": "2026-12-09T14:09:24Z",
+      "source": "hf-papers",
+      "source_id": "2612.05657"
     },
     "https://arxiv.org/abs/2612.06137": {
       "published_at": "2026-12-04T14:10:14Z",
@@ -95,6 +90,11 @@
       "published_at": "2026-12-09T03:05:14Z",
       "source": "hf-papers",
       "source_id": "2612.11484"
+    },
+    "https://arxiv.org/abs/2612.13684": {
+      "published_at": "2026-12-09T14:09:24Z",
+      "source": "hf-papers",
+      "source_id": "2612.13684"
     },
     "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": {
       "published_at": "2026-12-06T03:05:15Z",
@@ -5148,6 +5148,30 @@
       ],
       "ts": "2026-12-09T03:05:14Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 56,
+      "eligible_per_source": {
+        "hf-papers": 31,
+        "hn": 22,
+        "lobsters": 3
+      },
+      "interests": {
+        "created": [
+          "voice-agents-think-while-they-talk (3)"
+        ],
+        "rejected": 1,
+        "status": "ran",
+        "updated": []
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.05657",
+        "hf-papers-2612.13684"
+      ],
+      "ts": "2026-12-09T14:09:24Z",
+      "window": "morning"
     }
   ]
 }
