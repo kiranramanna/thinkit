@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-08T14:09:02Z",
+  "last_pruned_ts": "2026-12-09T03:05:14Z",
   "published_urls": {
     "https://andonlabs.com/evals/mmm-bench": {
       "published_at": "2026-12-05T14:04:55Z",
@@ -10,11 +10,6 @@
       "published_at": "2026-12-03T14:05:24Z",
       "source": "hf-papers",
       "source_id": "2611.36706"
-    },
-    "https://arxiv.org/abs/2611.41434": {
-      "published_at": "2026-12-02T03:05:19Z",
-      "source": "hf-papers",
-      "source_id": "2611.41434"
     },
     "https://arxiv.org/abs/2612.00565": {
       "published_at": "2026-12-03T03:13:37Z",
@@ -96,6 +91,11 @@
       "source": "hf-papers",
       "source_id": "2612.10884"
     },
+    "https://arxiv.org/abs/2612.11484": {
+      "published_at": "2026-12-09T03:05:14Z",
+      "source": "hf-papers",
+      "source_id": "2612.11484"
+    },
     "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": {
       "published_at": "2026-12-06T03:05:15Z",
       "source": "hn",
@@ -105,6 +105,11 @@
       "published_at": "2026-12-06T14:05:24Z",
       "source": "hn",
       "source_id": "50774578"
+    },
+    "https://openrouter.ai/state-of-ai/2026": {
+      "published_at": "2026-12-09T03:05:14Z",
+      "source": "hn",
+      "source_id": "50810899"
     },
     "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html": {
       "published_at": "2026-12-04T14:10:14Z",
@@ -130,11 +135,6 @@
       "published_at": "2026-12-07T03:05:07Z",
       "source": "hn",
       "source_id": "50783316"
-    },
-    "https://www.requesty.ai/blog/claude-5-minute-prompt-cache": {
-      "published_at": "2026-12-02T03:05:19Z",
-      "source": "hn",
-      "source_id": "50717029"
     },
     "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612": {
       "published_at": "2026-12-06T03:05:15Z",
@@ -5126,6 +5126,28 @@
       ],
       "ts": "2026-12-08T14:09:02Z",
       "window": "morning"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 46,
+      "eligible_per_source": {
+        "hf-papers": 15,
+        "hn": 27,
+        "lobsters": 4
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": []
+      },
+      "posts_written": 2,
+      "selected": [
+        "hn-50810899",
+        "hf-papers-2612.11484"
+      ],
+      "ts": "2026-12-09T03:05:14Z",
+      "window": "evening"
     }
   ]
 }
