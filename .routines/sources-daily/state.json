@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-09T14:09:24Z",
+  "last_pruned_ts": "2026-12-10T03:05:06Z",
   "published_urls": {
     "https://andonlabs.com/evals/mmm-bench": {
       "published_at": "2026-12-05T14:04:55Z",
@@ -86,10 +86,20 @@
       "source": "hf-papers",
       "source_id": "2612.10884"
     },
+    "https://arxiv.org/abs/2612.11172": {
+      "published_at": "2026-12-10T03:05:06Z",
+      "source": "hf-papers",
+      "source_id": "2612.11172"
+    },
     "https://arxiv.org/abs/2612.11484": {
       "published_at": "2026-12-09T03:05:14Z",
       "source": "hf-papers",
       "source_id": "2612.11484"
+    },
+    "https://arxiv.org/abs/2612.12838": {
+      "published_at": "2026-12-10T03:05:06Z",
+      "source": "hf-papers",
+      "source_id": "2612.12838"
     },
     "https://arxiv.org/abs/2612.13684": {
       "published_at": "2026-12-09T14:09:24Z",
@@ -5172,6 +5182,28 @@
       ],
       "ts": "2026-12-09T14:09:24Z",
       "window": "morning"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 54,
+      "eligible_per_source": {
+        "hf-papers": 29,
+        "hn": 23,
+        "lobsters": 2
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": []
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.12838",
+        "hf-papers-2612.11172"
+      ],
+      "ts": "2026-12-10T03:05:06Z",
+      "window": "evening"
     }
   ]
 }
