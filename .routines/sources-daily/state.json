@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-11T03:05:45Z",
+  "last_pruned_ts": "2026-12-11T14:05:18Z",
   "published_urls": {
     "https://andonlabs.com/evals/mmm-bench": {
       "published_at": "2026-12-05T14:04:55Z",
@@ -35,11 +35,6 @@
       "published_at": "2026-12-10T14:05:04Z",
       "source": "hf-papers",
       "source_id": "2612.05870"
-    },
-    "https://arxiv.org/abs/2612.06137": {
-      "published_at": "2026-12-04T14:10:14Z",
-      "source": "hf-papers",
-      "source_id": "2612.06137"
     },
     "https://arxiv.org/abs/2612.06254": {
       "published_at": "2026-12-06T14:05:24Z",
@@ -96,6 +91,16 @@
       "source": "hf-papers",
       "source_id": "2612.13684"
     },
+    "https://arxiv.org/abs/2612.15230": {
+      "published_at": "2026-12-11T14:05:18Z",
+      "source": "hf-papers",
+      "source_id": "2612.15230"
+    },
+    "https://arxiv.org/abs/2612.16984": {
+      "published_at": "2026-12-11T14:05:18Z",
+      "source": "hf-papers",
+      "source_id": "2612.16984"
+    },
     "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance": {
       "published_at": "2026-12-11T03:05:45Z",
       "source": "hn",
@@ -115,11 +120,6 @@
       "published_at": "2026-12-09T03:05:14Z",
       "source": "hn",
       "source_id": "50810899"
-    },
-    "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html": {
-      "published_at": "2026-12-04T14:10:14Z",
-      "source": "hn",
-      "source_id": "50748168"
     },
     "https://spectrum.ieee.org/anthropic-ipo-security": {
       "published_at": "2026-12-05T03:04:57Z",
@@ -5238,6 +5238,27 @@
       ],
       "ts": "2026-12-11T03:05:45Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 56,
+      "eligible_per_source": {
+        "hf-papers": 32,
+        "hn": 24
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": []
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.15230",
+        "hf-papers-2612.16984"
+      ],
+      "ts": "2026-12-11T14:05:18Z",
+      "window": "morning"
     }
   ]
 }
