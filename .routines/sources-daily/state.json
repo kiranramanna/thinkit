@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-10T14:05:04Z",
+  "last_pruned_ts": "2026-12-11T03:05:45Z",
   "published_urls": {
     "https://andonlabs.com/evals/mmm-bench": {
       "published_at": "2026-12-05T14:04:55Z",
@@ -10,16 +10,6 @@
       "published_at": "2026-12-08T03:10:03Z",
       "source": "hf-papers",
       "source_id": "2612.02298"
-    },
-    "https://arxiv.org/abs/2612.02821": {
-      "published_at": "2026-12-04T03:09:43Z",
-      "source": "hf-papers",
-      "source_id": "2612.02821"
-    },
-    "https://arxiv.org/abs/2612.03329": {
-      "published_at": "2026-12-04T03:09:43Z",
-      "source": "hf-papers",
-      "source_id": "2612.03329"
     },
     "https://arxiv.org/abs/2612.04123": {
       "published_at": "2026-12-05T14:04:55Z",
@@ -91,6 +81,11 @@
       "source": "hf-papers",
       "source_id": "2612.11484"
     },
+    "https://arxiv.org/abs/2612.11711": {
+      "published_at": "2026-12-11T03:05:45Z",
+      "source": "hf-papers",
+      "source_id": "2612.11711"
+    },
     "https://arxiv.org/abs/2612.12838": {
       "published_at": "2026-12-10T03:05:06Z",
       "source": "hf-papers",
@@ -100,6 +95,11 @@
       "published_at": "2026-12-09T14:09:24Z",
       "source": "hf-papers",
       "source_id": "2612.13684"
+    },
+    "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance": {
+      "published_at": "2026-12-11T03:05:45Z",
+      "source": "hn",
+      "source_id": "50843712"
     },
     "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": {
       "published_at": "2026-12-06T03:05:15Z",
@@ -5216,6 +5216,28 @@
       ],
       "ts": "2026-12-10T14:05:04Z",
       "window": "morning"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 41,
+      "eligible_per_source": {
+        "hf-papers": 13,
+        "hn": 26,
+        "lobsters": 2
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": []
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.11711",
+        "hn-50843712"
+      ],
+      "ts": "2026-12-11T03:05:45Z",
+      "window": "evening"
     }
   ]
 }
