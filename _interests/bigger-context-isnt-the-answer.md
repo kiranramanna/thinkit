@@ -80,6 +80,15 @@ entries:
       complaint that irreversible compaction throws away the finding you
       need later.
 
+  - date: 2026-12-12
+    kind: post
+    post: stop-making-your-agent-recompute-its-own-state
+    why: >
+      Latest turn: answers the model-or-harness question directly, with
+      Perdura's runtime keeping task state as a running program and
+      showing the model a projection, cutting the cost of re-deriving
+      state from the transcript each step.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.

@@ -52,6 +52,15 @@ entries:
       guaranteed over ultra-long horizons, closing the loop on
       'experience compounds'.
 
+  - date: 2026-12-12
+    kind: post
+    post: your-agents-skill-memory-needs-a-belief-state
+    why: >
+      Latest turn: procedural skill memory retrieved like naive RAG
+      misleads agents, and B-MEM grounds each skill's use in an explicit
+      belief state, fusing the thread's earlier belief and naive-RAG
+      arguments into one fix.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.

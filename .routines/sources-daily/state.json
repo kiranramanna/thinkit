@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-11T14:05:18Z",
+  "last_pruned_ts": "2026-12-12T03:04:53Z",
   "published_urls": {
     "https://andonlabs.com/evals/mmm-bench": {
       "published_at": "2026-12-05T14:04:55Z",
@@ -21,10 +21,10 @@
       "source": "hf-papers",
       "source_id": "2612.04464"
     },
-    "https://arxiv.org/abs/2612.04874": {
-      "published_at": "2026-12-05T03:04:57Z",
+    "https://arxiv.org/abs/2612.05288": {
+      "published_at": "2026-12-12T03:04:53Z",
       "source": "hf-papers",
-      "source_id": "2612.04874"
+      "source_id": "2612.05288"
     },
     "https://arxiv.org/abs/2612.05657": {
       "published_at": "2026-12-09T14:09:24Z",
@@ -96,6 +96,11 @@
       "source": "hf-papers",
       "source_id": "2612.15230"
     },
+    "https://arxiv.org/abs/2612.16400": {
+      "published_at": "2026-12-12T03:04:53Z",
+      "source": "hf-papers",
+      "source_id": "2612.16400"
+    },
     "https://arxiv.org/abs/2612.16984": {
       "published_at": "2026-12-11T14:05:18Z",
       "source": "hf-papers",
@@ -120,11 +125,6 @@
       "published_at": "2026-12-09T03:05:14Z",
       "source": "hn",
       "source_id": "50810899"
-    },
-    "https://spectrum.ieee.org/anthropic-ipo-security": {
-      "published_at": "2026-12-05T03:04:57Z",
-      "source": "hn",
-      "source_id": "50764475"
     },
     "https://twitter.com/rohanpaul_ai/status/2128994665320079536": {
       "published_at": "2026-12-07T03:05:07Z",
@@ -5259,6 +5259,31 @@
       ],
       "ts": "2026-12-11T14:05:18Z",
       "window": "morning"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 54,
+      "eligible_per_source": {
+        "hf-papers": 29,
+        "hn": 24,
+        "lobsters": 1
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": [
+          "agent-memory-is-overrated (+1)",
+          "bigger-context-isnt-the-answer (+1)"
+        ]
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.16400",
+        "hf-papers-2612.05288"
+      ],
+      "ts": "2026-12-12T03:04:53Z",
+      "window": "evening"
     }
   ]
 }
