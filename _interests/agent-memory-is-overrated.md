@@ -61,6 +61,16 @@ entries:
       belief state, fusing the thread's earlier belief and naive-RAG
       arguments into one fix.
 
+  - date: 2026-12-12
+    kind: post
+    post: the-benchmark-that-grades-memory-not-the-model
+    why: >
+      A benchmark that measures the gap head-on: across 54 LLMs on real
+      long-horizon user traces, lifelong memory and scale both help yet
+      frontier models stay far from robust personal intelligence. It
+      quantifies what earlier posts argued qualitatively — retained
+      memory does not deliver the personalization teams assume.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.

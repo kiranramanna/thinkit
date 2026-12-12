@@ -78,6 +78,17 @@ entries:
       trajectory grading, and the agent harness itself swings results
       nearly 20 points.
 
+  - date: 2026-12-12
+    kind: post
+    post: when-agents-search-to-confirm-not-to-find-out
+    why: >
+      The sharpest version of the thesis yet: an agent smuggles its own
+      guess into its search queries, so the final answer and every
+      citation still check out while the retrieval underneath was
+      rigged. It makes the case concrete that answer-and-source grading
+      misses the behavior, and you have to grade the queries the agent
+      actually wrote.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.

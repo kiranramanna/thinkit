@@ -1,20 +1,15 @@
 {
-  "last_pruned_ts": "2026-12-12T03:04:53Z",
+  "last_pruned_ts": "2026-12-12T14:04:51Z",
   "published_urls": {
-    "https://andonlabs.com/evals/mmm-bench": {
-      "published_at": "2026-12-05T14:04:55Z",
-      "source": "hn",
-      "source_id": "50769052"
+    "https://arxiv.org/abs/2611.40844": {
+      "published_at": "2026-12-12T14:04:51Z",
+      "source": "hf-papers",
+      "source_id": "2611.40844"
     },
     "https://arxiv.org/abs/2612.02298": {
       "published_at": "2026-12-08T03:10:03Z",
       "source": "hf-papers",
       "source_id": "2612.02298"
-    },
-    "https://arxiv.org/abs/2612.04123": {
-      "published_at": "2026-12-05T14:04:55Z",
-      "source": "hf-papers",
-      "source_id": "2612.04123"
     },
     "https://arxiv.org/abs/2612.04464": {
       "published_at": "2026-12-07T14:04:58Z",
@@ -130,6 +125,11 @@
       "published_at": "2026-12-07T03:05:07Z",
       "source": "hn",
       "source_id": "50788570"
+    },
+    "https://www.danshapiro.com/blog/2026/12/search-smuggling": {
+      "published_at": "2026-12-12T14:04:51Z",
+      "source": "hn",
+      "source_id": "50863065"
     },
     "https://www.potluria.com/blog/local-models-are-good-enough-now": {
       "published_at": "2026-12-07T03:05:07Z",
@@ -5284,6 +5284,31 @@
       ],
       "ts": "2026-12-12T03:04:53Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 54,
+      "eligible_per_source": {
+        "hf-papers": 30,
+        "hn": 23,
+        "lobsters": 1
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": [
+          "grading-agents-on-behavior-not-the-answer (+1)",
+          "agent-memory-is-overrated (+1)"
+        ]
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2611.40844",
+        "hn-50863065"
+      ],
+      "ts": "2026-12-12T14:04:51Z",
+      "window": "morning"
     }
   ]
 }
