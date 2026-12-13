@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-13T03:10:00Z",
+  "last_pruned_ts": "2026-12-13T14:05:03Z",
   "published_urls": {
     "https://arxiv.org/abs/2611.40844": {
       "published_at": "2026-12-12T14:04:51Z",
@@ -31,15 +31,15 @@
       "source": "hf-papers",
       "source_id": "2612.05870"
     },
-    "https://arxiv.org/abs/2612.06254": {
-      "published_at": "2026-12-06T14:05:24Z",
-      "source": "hf-papers",
-      "source_id": "2612.06254"
-    },
     "https://arxiv.org/abs/2612.06851": {
       "published_at": "2026-12-07T14:04:58Z",
       "source": "hf-papers",
       "source_id": "2612.06851"
+    },
+    "https://arxiv.org/abs/2612.07307": {
+      "published_at": "2026-12-13T14:05:03Z",
+      "source": "hf-papers",
+      "source_id": "2612.07307"
     },
     "https://arxiv.org/abs/2612.07331": {
       "published_at": "2026-12-08T03:10:03Z",
@@ -115,11 +115,6 @@
       "published_at": "2026-12-11T03:05:45Z",
       "source": "hn",
       "source_id": "50843712"
-    },
-    "https://mistral.ai/products/vibe": {
-      "published_at": "2026-12-06T14:05:24Z",
-      "source": "hn",
-      "source_id": "50774578"
     },
     "https://openrouter.ai/state-of-ai/2026": {
       "published_at": "2026-12-09T03:05:14Z",
@@ -5331,6 +5326,29 @@
       ],
       "ts": "2026-12-13T03:10:00Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 55,
+      "eligible_per_source": {
+        "hf-papers": 29,
+        "hn": 25,
+        "lobsters": 1
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": [
+          "grading-agents-on-behavior-not-the-answer (+1)"
+        ]
+      },
+      "posts_written": 1,
+      "selected": [
+        "hf-papers-2612.07307"
+      ],
+      "ts": "2026-12-13T14:05:03Z",
+      "window": "morning"
     }
   ]
 }

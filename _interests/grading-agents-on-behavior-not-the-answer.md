@@ -89,6 +89,18 @@ entries:
       misses the behavior, and you have to grade the queries the agent
       actually wrote.
 
+  - date: 2026-12-13
+    kind: post
+    post: green-tests-arent-a-passing-code-review
+    why: >
+      Pushes the thesis into code review itself: ~90% of agent patches
+      keep tests green, yet half of those still fail maintainability
+      review, and the models best at staying green score worst on
+      quality. Test-pass turns out to be one more answer-only signal
+      that flatters the agent, and the paper's fix — a panel of cross-
+      family LLM judges grading the review rather than the run — is the
+      behavior-grading argument applied to the merge gate.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.
