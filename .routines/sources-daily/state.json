@@ -1,10 +1,15 @@
 {
-  "last_pruned_ts": "2026-12-14T03:05:15Z",
+  "last_pruned_ts": "2026-12-14T14:05:02Z",
   "published_urls": {
     "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models": {
       "published_at": "2026-12-14T03:05:15Z",
       "source": "hn",
       "source_id": "50872677"
+    },
+    "https://api-docs.deepseek.com/zh-cn/updates": {
+      "published_at": "2026-12-14T14:05:02Z",
+      "source": "hn",
+      "source_id": "50889013"
     },
     "https://arxiv.org/abs/2611.40844": {
       "published_at": "2026-12-12T14:04:51Z",
@@ -15,11 +20,6 @@
       "published_at": "2026-12-08T03:10:03Z",
       "source": "hf-papers",
       "source_id": "2612.02298"
-    },
-    "https://arxiv.org/abs/2612.04464": {
-      "published_at": "2026-12-07T14:04:58Z",
-      "source": "hf-papers",
-      "source_id": "2612.04464"
     },
     "https://arxiv.org/abs/2612.05288": {
       "published_at": "2026-12-12T03:04:53Z",
@@ -35,11 +35,6 @@
       "published_at": "2026-12-10T14:05:04Z",
       "source": "hf-papers",
       "source_id": "2612.05870"
-    },
-    "https://arxiv.org/abs/2612.06851": {
-      "published_at": "2026-12-07T14:04:58Z",
-      "source": "hf-papers",
-      "source_id": "2612.06851"
     },
     "https://arxiv.org/abs/2612.07307": {
       "published_at": "2026-12-13T14:05:03Z",
@@ -80,6 +75,11 @@
       "published_at": "2026-12-11T03:05:45Z",
       "source": "hf-papers",
       "source_id": "2612.11711"
+    },
+    "https://arxiv.org/abs/2612.12533": {
+      "published_at": "2026-12-14T14:05:02Z",
+      "source": "hf-papers",
+      "source_id": "2612.12533"
     },
     "https://arxiv.org/abs/2612.12838": {
       "published_at": "2026-12-10T03:05:06Z",
@@ -5373,6 +5373,28 @@
       ],
       "ts": "2026-12-14T03:05:15Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 50,
+      "eligible_per_source": {
+        "hf-papers": 25,
+        "hn": 24,
+        "lobsters": 1
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": []
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.12533",
+        "hn-50889013"
+      ],
+      "ts": "2026-12-14T14:05:02Z",
+      "window": "morning"
     }
   ]
 }
