@@ -106,6 +106,17 @@ entries:
       the model — scoped permissions, deterministic APIs, credential
       brokering — exactly what this story has been building toward.
 
+  - date: 2026-12-14
+    kind: post
+    post: written-rules-in-skills-are-suggestions-not-guardrails
+    why: >
+      The production-logs companion to the Unfinished-Bench entry: 3,787
+      rule violations logged straight out of skill files are the
+      plainest field evidence yet that a written rule is attended to,
+      not enforced. Lands the whole arc on one rule of thumb — if a
+      violation would cost you an incident, it was never a rule, it was
+      deterministic code you hadn't written yet.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.
