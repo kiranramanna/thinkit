@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-15T03:05:19Z",
+  "last_pruned_ts": "2026-12-15T14:05:22Z",
   "published_urls": {
     "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models": {
       "published_at": "2026-12-14T03:05:15Z",
@@ -41,20 +41,10 @@
       "source": "hf-papers",
       "source_id": "2612.07307"
     },
-    "https://arxiv.org/abs/2612.07500": {
-      "published_at": "2026-12-08T14:09:02Z",
-      "source": "hf-papers",
-      "source_id": "2612.07500"
-    },
     "https://arxiv.org/abs/2612.10052": {
       "published_at": "2026-12-10T14:05:04Z",
       "source": "hf-papers",
       "source_id": "2612.10052"
-    },
-    "https://arxiv.org/abs/2612.10884": {
-      "published_at": "2026-12-08T14:09:02Z",
-      "source": "hf-papers",
-      "source_id": "2612.10884"
     },
     "https://arxiv.org/abs/2612.11172": {
       "published_at": "2026-12-10T03:05:06Z",
@@ -110,6 +100,16 @@
       "published_at": "2026-12-13T03:10:00Z",
       "source": "hf-papers",
       "source_id": "2612.17246"
+    },
+    "https://arxiv.org/abs/2612.18082": {
+      "published_at": "2026-12-15T14:05:22Z",
+      "source": "hf-papers",
+      "source_id": "2612.18082"
+    },
+    "https://arxiv.org/abs/2612.21234": {
+      "published_at": "2026-12-15T14:05:22Z",
+      "source": "hf-papers",
+      "source_id": "2612.21234"
     },
     "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance": {
       "published_at": "2026-12-11T03:05:45Z",
@@ -5417,6 +5417,28 @@
       ],
       "ts": "2026-12-15T03:05:19Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 58,
+      "eligible_per_source": {
+        "hf-papers": 26,
+        "hn": 28,
+        "lobsters": 4
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": []
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.18082",
+        "hf-papers-2612.21234"
+      ],
+      "ts": "2026-12-15T14:05:22Z",
+      "window": "morning"
     }
   ]
 }
