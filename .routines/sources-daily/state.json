@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-14T14:05:02Z",
+  "last_pruned_ts": "2026-12-15T03:05:19Z",
   "published_urls": {
     "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models": {
       "published_at": "2026-12-14T03:05:15Z",
@@ -16,10 +16,10 @@
       "source": "hf-papers",
       "source_id": "2611.40844"
     },
-    "https://arxiv.org/abs/2612.02298": {
-      "published_at": "2026-12-08T03:10:03Z",
+    "https://arxiv.org/abs/2612.03355": {
+      "published_at": "2026-12-15T03:05:19Z",
       "source": "hf-papers",
-      "source_id": "2612.02298"
+      "source_id": "2612.03355"
     },
     "https://arxiv.org/abs/2612.05288": {
       "published_at": "2026-12-12T03:04:53Z",
@@ -40,11 +40,6 @@
       "published_at": "2026-12-13T14:05:03Z",
       "source": "hf-papers",
       "source_id": "2612.07307"
-    },
-    "https://arxiv.org/abs/2612.07331": {
-      "published_at": "2026-12-08T03:10:03Z",
-      "source": "hf-papers",
-      "source_id": "2612.07331"
     },
     "https://arxiv.org/abs/2612.07500": {
       "published_at": "2026-12-08T14:09:02Z",
@@ -120,6 +115,11 @@
       "published_at": "2026-12-11T03:05:45Z",
       "source": "hn",
       "source_id": "50843712"
+    },
+    "https://github.com/gradiated/grad": {
+      "published_at": "2026-12-15T03:05:19Z",
+      "source": "hn",
+      "source_id": "50893397"
     },
     "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models": {
       "published_at": "2026-12-14T03:05:15Z",
@@ -5395,6 +5395,28 @@
       ],
       "ts": "2026-12-14T14:05:02Z",
       "window": "morning"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 52,
+      "eligible_per_source": {
+        "hf-papers": 26,
+        "hn": 23,
+        "lobsters": 3
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": []
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.03355",
+        "hn-50893397"
+      ],
+      "ts": "2026-12-15T03:05:19Z",
+      "window": "evening"
     }
   ]
 }
