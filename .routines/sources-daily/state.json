@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-16T03:09:53Z",
+  "last_pruned_ts": "2026-12-16T14:05:35Z",
   "published_urls": {
     "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models": {
       "published_at": "2026-12-14T03:05:15Z",
@@ -25,11 +25,6 @@
       "published_at": "2026-12-12T03:04:53Z",
       "source": "hf-papers",
       "source_id": "2612.05288"
-    },
-    "https://arxiv.org/abs/2612.05657": {
-      "published_at": "2026-12-09T14:09:24Z",
-      "source": "hf-papers",
-      "source_id": "2612.05657"
     },
     "https://arxiv.org/abs/2612.05870": {
       "published_at": "2026-12-10T14:05:04Z",
@@ -65,11 +60,6 @@
       "published_at": "2026-12-10T03:05:06Z",
       "source": "hf-papers",
       "source_id": "2612.12838"
-    },
-    "https://arxiv.org/abs/2612.13684": {
-      "published_at": "2026-12-09T14:09:24Z",
-      "source": "hf-papers",
-      "source_id": "2612.13684"
     },
     "https://arxiv.org/abs/2612.13730": {
       "published_at": "2026-12-13T03:10:00Z",
@@ -110,6 +100,16 @@
       "published_at": "2026-12-16T03:09:53Z",
       "source": "hf-papers",
       "source_id": "2612.21970"
+    },
+    "https://arxiv.org/abs/2612.24280": {
+      "published_at": "2026-12-16T14:05:35Z",
+      "source": "hf-papers",
+      "source_id": "2612.24280"
+    },
+    "https://arxiv.org/abs/2612.24625": {
+      "published_at": "2026-12-16T14:05:35Z",
+      "source": "hf-papers",
+      "source_id": "2612.24625"
     },
     "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance": {
       "published_at": "2026-12-11T03:05:45Z",
@@ -5461,6 +5461,30 @@
       ],
       "ts": "2026-12-16T03:09:53Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 54,
+      "eligible_per_source": {
+        "hf-papers": 26,
+        "hn": 26,
+        "lobsters": 2
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": [
+          "agent-memory-is-overrated (+1)"
+        ]
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.24280",
+        "hf-papers-2612.24625"
+      ],
+      "ts": "2026-12-16T14:05:35Z",
+      "window": "morning"
     }
   ]
 }
