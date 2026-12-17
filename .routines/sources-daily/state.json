@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-17T03:04:41Z",
+  "last_pruned_ts": "2026-12-17T14:05:10Z",
   "published_urls": {
     "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models": {
       "published_at": "2026-12-14T03:05:15Z",
@@ -26,20 +26,15 @@
       "source": "hf-papers",
       "source_id": "2612.05288"
     },
-    "https://arxiv.org/abs/2612.05870": {
-      "published_at": "2026-12-10T14:05:04Z",
-      "source": "hf-papers",
-      "source_id": "2612.05870"
-    },
     "https://arxiv.org/abs/2612.07307": {
       "published_at": "2026-12-13T14:05:03Z",
       "source": "hf-papers",
       "source_id": "2612.07307"
     },
-    "https://arxiv.org/abs/2612.10052": {
-      "published_at": "2026-12-10T14:05:04Z",
+    "https://arxiv.org/abs/2612.11568": {
+      "published_at": "2026-12-17T14:05:10Z",
       "source": "hf-papers",
-      "source_id": "2612.10052"
+      "source_id": "2612.11568"
     },
     "https://arxiv.org/abs/2612.11711": {
       "published_at": "2026-12-11T03:05:45Z",
@@ -120,6 +115,11 @@
       "published_at": "2026-12-16T03:09:53Z",
       "source": "hn",
       "source_id": "50911482"
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1": {
+      "published_at": "2026-12-17T14:05:10Z",
+      "source": "hn",
+      "source_id": "50925298"
     },
     "https://github.com/gradiated/grad": {
       "published_at": "2026-12-15T03:05:19Z",
@@ -5509,6 +5509,30 @@
       ],
       "ts": "2026-12-17T03:04:41Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 51,
+      "eligible_per_source": {
+        "hf-papers": 24,
+        "hn": 26,
+        "lobsters": 1
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": [
+          "voice-agents-think-while-they-talk (+1)"
+        ]
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.11568",
+        "hn-50925298"
+      ],
+      "ts": "2026-12-17T14:05:10Z",
+      "window": "morning"
     }
   ]
 }

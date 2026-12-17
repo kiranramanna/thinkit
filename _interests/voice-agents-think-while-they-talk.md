@@ -28,6 +28,15 @@ entries:
       architectural with async delegation and 80ms barge-in, extending
       the idea from reasoning latency to tool-call latency.
 
+  - date: 2026-12-17
+    kind: post
+    post: full-duplex-turns-barge-in-into-the-main-loop
+    why: >
+      First flagship product to ship the thesis: Google's full-duplex
+      Duplex 1 makes simultaneous listen-and-talk and barge-in the
+      default, moving the argument from research technique to a shipped
+      (beta) model and exposing where the stack breaks.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.
