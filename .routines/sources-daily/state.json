@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-16T14:05:35Z",
+  "last_pruned_ts": "2026-12-17T03:04:41Z",
   "published_urls": {
     "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models": {
       "published_at": "2026-12-14T03:05:15Z",
@@ -41,11 +41,6 @@
       "source": "hf-papers",
       "source_id": "2612.10052"
     },
-    "https://arxiv.org/abs/2612.11172": {
-      "published_at": "2026-12-10T03:05:06Z",
-      "source": "hf-papers",
-      "source_id": "2612.11172"
-    },
     "https://arxiv.org/abs/2612.11711": {
       "published_at": "2026-12-11T03:05:45Z",
       "source": "hf-papers",
@@ -55,11 +50,6 @@
       "published_at": "2026-12-14T14:05:02Z",
       "source": "hf-papers",
       "source_id": "2612.12533"
-    },
-    "https://arxiv.org/abs/2612.12838": {
-      "published_at": "2026-12-10T03:05:06Z",
-      "source": "hf-papers",
-      "source_id": "2612.12838"
     },
     "https://arxiv.org/abs/2612.13730": {
       "published_at": "2026-12-13T03:10:00Z",
@@ -101,6 +91,11 @@
       "source": "hf-papers",
       "source_id": "2612.21970"
     },
+    "https://arxiv.org/abs/2612.22634": {
+      "published_at": "2026-12-17T03:04:41Z",
+      "source": "hf-papers",
+      "source_id": "2612.22634"
+    },
     "https://arxiv.org/abs/2612.24280": {
       "published_at": "2026-12-16T14:05:35Z",
       "source": "hf-papers",
@@ -110,6 +105,11 @@
       "published_at": "2026-12-16T14:05:35Z",
       "source": "hf-papers",
       "source_id": "2612.24625"
+    },
+    "https://arxiv.org/abs/2612.24800": {
+      "published_at": "2026-12-17T03:04:41Z",
+      "source": "hf-papers",
+      "source_id": "2612.24800"
     },
     "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance": {
       "published_at": "2026-12-11T03:05:45Z",
@@ -5485,6 +5485,30 @@
       ],
       "ts": "2026-12-16T14:05:35Z",
       "window": "morning"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 51,
+      "eligible_per_source": {
+        "hf-papers": 24,
+        "hn": 26,
+        "lobsters": 1
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": [
+          "grading-agents-on-behavior-not-the-answer (+1)"
+        ]
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.22634",
+        "hf-papers-2612.24800"
+      ],
+      "ts": "2026-12-17T03:04:41Z",
+      "window": "evening"
     }
   ]
 }

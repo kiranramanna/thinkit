@@ -101,6 +101,19 @@ entries:
       family LLM judges grading the review rather than the run — is the
       behavior-grading argument applied to the merge gate.
 
+  - date: 2026-12-17
+    kind: post
+    post: the-small-decisions-where-your-agent-quietly-fails
+    why: >
+      Turns the thread onto the evaluators themselves: AS1Bench
+      benchmarks the System-One decision models that do an agent's in-
+      loop verification, rubric grading and safety checks, and finds
+      them weakest at exactly the hard part the earlier posts kept
+      circling — judging whether a long trajectory actually completed
+      and localizing where a multi-step run went wrong. To grade
+      behavior you need reliable verifiers, and this shows they aren't
+      there yet.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.
