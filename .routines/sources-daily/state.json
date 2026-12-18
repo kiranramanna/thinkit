@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-17T14:05:10Z",
+  "last_pruned_ts": "2026-12-18T03:05:28Z",
   "published_urls": {
     "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models": {
       "published_at": "2026-12-14T03:05:15Z",
@@ -35,11 +35,6 @@
       "published_at": "2026-12-17T14:05:10Z",
       "source": "hf-papers",
       "source_id": "2612.11568"
-    },
-    "https://arxiv.org/abs/2612.11711": {
-      "published_at": "2026-12-11T03:05:45Z",
-      "source": "hf-papers",
-      "source_id": "2612.11711"
     },
     "https://arxiv.org/abs/2612.12533": {
       "published_at": "2026-12-14T14:05:02Z",
@@ -106,11 +101,6 @@
       "source": "hf-papers",
       "source_id": "2612.24800"
     },
-    "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance": {
-      "published_at": "2026-12-11T03:05:45Z",
-      "source": "hn",
-      "source_id": "50843712"
-    },
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": {
       "published_at": "2026-12-16T03:09:53Z",
       "source": "hn",
@@ -125,6 +115,11 @@
       "published_at": "2026-12-15T03:05:19Z",
       "source": "hn",
       "source_id": "50893397"
+    },
+    "https://mistral.ai/news/mistral-5": {
+      "published_at": "2026-12-18T03:05:28Z",
+      "source": "hn",
+      "source_id": "50940325"
     },
     "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models": {
       "published_at": "2026-12-14T03:05:15Z",
@@ -5533,6 +5528,32 @@
       ],
       "ts": "2026-12-17T14:05:10Z",
       "window": "morning"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 57,
+      "eligible_per_source": {
+        "hf-papers": 28,
+        "hn": 29
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": [
+          "good-enough-local-models (+1)"
+        ]
+      },
+      "posts_written": 1,
+      "refused": [
+        "hf-papers-2612.25636: policy 4/7 \u2014 Apriel is the writer's employer's (ServiceNow) own model; first-person post reads as undisclosed promotion/employer conflict"
+      ],
+      "selected": [
+        "hf-papers-2612.25636",
+        "hn-50940325"
+      ],
+      "ts": "2026-12-18T03:05:28Z",
+      "window": "evening"
     }
   ]
 }

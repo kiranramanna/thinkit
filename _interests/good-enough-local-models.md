@@ -51,6 +51,16 @@ entries:
       workloads and the fight has moved to ergonomics and per-workload
       fit, with cheap 24GB-class hardware now the baseline.
 
+  - date: 2026-12-18
+    kind: post
+    post: mistral-5-bets-on-active-parameters-for-agent-workloads
+    why: >
+      The thesis meets a shipped model: an open-weight MoE whose
+      ~7B-active Nano fits on a single H100 at roughly half the cost,
+      exactly the good-enough-open case the thread predicted. Adds the
+      active-parameter economics angle and insists the vendor benchmarks
+      mean nothing until your own eval harness runs on your own traces.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.
