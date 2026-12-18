@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-18T03:05:28Z",
+  "last_pruned_ts": "2026-12-18T14:05:00Z",
   "published_urls": {
     "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models": {
       "published_at": "2026-12-14T03:05:15Z",
@@ -46,20 +46,10 @@
       "source": "hf-papers",
       "source_id": "2612.13730"
     },
-    "https://arxiv.org/abs/2612.15230": {
-      "published_at": "2026-12-11T14:05:18Z",
-      "source": "hf-papers",
-      "source_id": "2612.15230"
-    },
     "https://arxiv.org/abs/2612.16400": {
       "published_at": "2026-12-12T03:04:53Z",
       "source": "hf-papers",
       "source_id": "2612.16400"
-    },
-    "https://arxiv.org/abs/2612.16984": {
-      "published_at": "2026-12-11T14:05:18Z",
-      "source": "hf-papers",
-      "source_id": "2612.16984"
     },
     "https://arxiv.org/abs/2612.17246": {
       "published_at": "2026-12-13T03:10:00Z",
@@ -101,6 +91,11 @@
       "source": "hf-papers",
       "source_id": "2612.24800"
     },
+    "https://arxiv.org/abs/2612.28044": {
+      "published_at": "2026-12-18T14:05:00Z",
+      "source": "hf-papers",
+      "source_id": "2612.28044"
+    },
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": {
       "published_at": "2026-12-16T03:09:53Z",
       "source": "hn",
@@ -115,6 +110,11 @@
       "published_at": "2026-12-15T03:05:19Z",
       "source": "hn",
       "source_id": "50893397"
+    },
+    "https://hamel.dev/blog/posts/benchmarks": {
+      "published_at": "2026-12-18T14:05:00Z",
+      "source": "hn",
+      "source_id": "50948647"
     },
     "https://mistral.ai/news/mistral-5": {
       "published_at": "2026-12-18T03:05:28Z",
@@ -5554,6 +5554,28 @@
       ],
       "ts": "2026-12-18T03:05:28Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 55,
+      "eligible_per_source": {
+        "hf-papers": 28,
+        "hn": 26,
+        "lobsters": 1
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": []
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.28044",
+        "hn-50948647"
+      ],
+      "ts": "2026-12-18T14:05:00Z",
+      "window": "morning"
     }
   ]
 }
