@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-19T03:05:34Z",
+  "last_pruned_ts": "2026-12-19T14:08:30Z",
   "published_urls": {
     "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models": {
       "published_at": "2026-12-14T03:05:15Z",
@@ -10,11 +10,6 @@
       "published_at": "2026-12-14T14:05:02Z",
       "source": "hn",
       "source_id": "50889013"
-    },
-    "https://arxiv.org/abs/2611.40844": {
-      "published_at": "2026-12-12T14:04:51Z",
-      "source": "hf-papers",
-      "source_id": "2611.40844"
     },
     "https://arxiv.org/abs/2612.03355": {
       "published_at": "2026-12-15T03:05:19Z",
@@ -91,6 +86,11 @@
       "source": "hf-papers",
       "source_id": "2612.28044"
     },
+    "https://arxiv.org/abs/2612.28290": {
+      "published_at": "2026-12-19T14:08:30Z",
+      "source": "hf-papers",
+      "source_id": "2612.28290"
+    },
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": {
       "published_at": "2026-12-16T03:09:53Z",
       "source": "hn",
@@ -100,6 +100,11 @@
       "published_at": "2026-12-17T14:05:10Z",
       "source": "hn",
       "source_id": "50925298"
+    },
+    "https://github.com/V3sr/chonk.cpp": {
+      "published_at": "2026-12-19T14:08:30Z",
+      "source": "hn",
+      "source_id": "50956530"
     },
     "https://github.com/gradiated/grad": {
       "published_at": "2026-12-15T03:05:19Z",
@@ -125,11 +130,6 @@
       "published_at": "2026-12-19T03:05:34Z",
       "source": "hn",
       "source_id": "50953208"
-    },
-    "https://www.danshapiro.com/blog/2026/12/search-smuggling": {
-      "published_at": "2026-12-12T14:04:51Z",
-      "source": "hn",
-      "source_id": "50863065"
     }
   },
   "runs": [
@@ -5600,6 +5600,30 @@
       ],
       "ts": "2026-12-19T03:05:34Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 53,
+      "eligible_per_source": {
+        "hf-papers": 27,
+        "hn": 24,
+        "lobsters": 2
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": [
+          "good-enough-local-models (+1)"
+        ]
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.28290",
+        "hn-50956530"
+      ],
+      "ts": "2026-12-19T14:08:30Z",
+      "window": "morning"
     }
   ]
 }

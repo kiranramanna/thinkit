@@ -61,6 +61,15 @@ entries:
       active-parameter economics angle and insists the vendor benchmarks
       mean nothing until your own eval harness runs on your own traces.
 
+  - date: 2026-12-19
+    kind: post
+    post: a-95b-model-on-a-3090-is-a-cache-hit-problem
+    why: >
+      Adds the mechanism behind the thesis: a sparse 95B MoE decodes at
+      ~108 tok/s on one 24GB 3090 by keeping hot experts in VRAM and
+      streaming the rest, turning VRAM from a hard ceiling into a cache-
+      hit-rate problem.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.
