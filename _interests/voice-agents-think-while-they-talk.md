@@ -37,6 +37,17 @@ entries:
       default, moving the argument from research technique to a shipped
       (beta) model and exposing where the stack breaks.
 
+  - date: 2026-12-19
+    kind: post
+    post: a-voice-agent-that-watches-while-it-listens
+    why: >
+      GPT-Live-1.2 extends the full-duplex thesis from voice to video:
+      listening, speaking, and watching camera or screen frames at once
+      while delegating hard reasoning to a frontier model. The same
+      overlap-while-thinking loop, now multimodal and shipped in a
+      flagship, with a tunable speech_eagerness knob exposing barge-in
+      timing as an API parameter.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.
