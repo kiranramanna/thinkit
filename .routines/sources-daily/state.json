@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-19T14:08:30Z",
+  "last_pruned_ts": "2026-12-20T03:09:28Z",
   "published_urls": {
     "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models": {
       "published_at": "2026-12-14T03:05:15Z",
@@ -30,16 +30,6 @@
       "published_at": "2026-12-14T14:05:02Z",
       "source": "hf-papers",
       "source_id": "2612.12533"
-    },
-    "https://arxiv.org/abs/2612.13730": {
-      "published_at": "2026-12-13T03:10:00Z",
-      "source": "hf-papers",
-      "source_id": "2612.13730"
-    },
-    "https://arxiv.org/abs/2612.17246": {
-      "published_at": "2026-12-13T03:10:00Z",
-      "source": "hf-papers",
-      "source_id": "2612.17246"
     },
     "https://arxiv.org/abs/2612.18082": {
       "published_at": "2026-12-15T14:05:22Z",
@@ -75,6 +65,11 @@
       "published_at": "2026-12-17T03:04:41Z",
       "source": "hf-papers",
       "source_id": "2612.24800"
+    },
+    "https://arxiv.org/abs/2612.25628": {
+      "published_at": "2026-12-20T03:09:28Z",
+      "source": "hf-papers",
+      "source_id": "2612.25628"
     },
     "https://arxiv.org/abs/2612.28028": {
       "published_at": "2026-12-19T03:05:34Z",
@@ -125,6 +120,11 @@
       "published_at": "2026-12-14T03:05:15Z",
       "source": "hn",
       "source_id": "50869724"
+    },
+    "https://news.ycombinator.com/item?id=50968353": {
+      "published_at": "2026-12-20T03:09:28Z",
+      "source": "hn",
+      "source_id": "50968353"
     },
     "https://openai.com/index/introducing-gpt-live-1-2": {
       "published_at": "2026-12-19T03:05:34Z",
@@ -5624,6 +5624,29 @@
       ],
       "ts": "2026-12-19T14:08:30Z",
       "window": "morning"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 52,
+      "eligible_per_source": {
+        "hf-papers": 27,
+        "hn": 25
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": [
+          "grading-agents-on-behavior-not-the-answer (+1)"
+        ]
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.25628",
+        "hn-50968353"
+      ],
+      "ts": "2026-12-20T03:09:28Z",
+      "window": "evening"
     }
   ]
 }

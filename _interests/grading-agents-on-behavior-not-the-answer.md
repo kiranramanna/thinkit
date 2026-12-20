@@ -114,6 +114,16 @@ entries:
       behavior you need reliable verifiers, and this shows they aren't
       there yet.
 
+  - date: 2026-12-20
+    kind: post
+    post: when-the-agent-cant-tell-a-blank-slide-from-a-result
+    why: >
+      Brings the lab-science evidence: FEAL finds roughly half of agent
+      failures are misread measurements, so the exam grades evidence-
+      grounded state and safe stopping rather than the final answer.
+      Strongest datapoint yet that the failure is behavioral, not just a
+      wrong result.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.
