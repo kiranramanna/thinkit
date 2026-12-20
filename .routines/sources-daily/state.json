@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-20T03:09:28Z",
+  "last_pruned_ts": "2026-12-20T14:13:44Z",
   "published_urls": {
     "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models": {
       "published_at": "2026-12-14T03:05:15Z",
@@ -15,11 +15,6 @@
       "published_at": "2026-12-15T03:05:19Z",
       "source": "hf-papers",
       "source_id": "2612.03355"
-    },
-    "https://arxiv.org/abs/2612.07307": {
-      "published_at": "2026-12-13T14:05:03Z",
-      "source": "hf-papers",
-      "source_id": "2612.07307"
     },
     "https://arxiv.org/abs/2612.11568": {
       "published_at": "2026-12-17T14:05:10Z",
@@ -70,6 +65,11 @@
       "published_at": "2026-12-20T03:09:28Z",
       "source": "hf-papers",
       "source_id": "2612.25628"
+    },
+    "https://arxiv.org/abs/2612.25928": {
+      "published_at": "2026-12-20T14:13:44Z",
+      "source": "hf-papers",
+      "source_id": "2612.25928"
     },
     "https://arxiv.org/abs/2612.28028": {
       "published_at": "2026-12-19T03:05:34Z",
@@ -130,6 +130,11 @@
       "published_at": "2026-12-19T03:05:34Z",
       "source": "hn",
       "source_id": "50953208"
+    },
+    "https://philipychen.com/writing/replicate-vs-shard": {
+      "published_at": "2026-12-20T14:13:44Z",
+      "source": "hn",
+      "source_id": "50955262"
     }
   },
   "runs": [
@@ -5647,6 +5652,30 @@
       ],
       "ts": "2026-12-20T03:09:28Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 54,
+      "eligible_per_source": {
+        "hf-papers": 27,
+        "hn": 25,
+        "lobsters": 2
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": [
+          "grading-agents-on-behavior-not-the-answer (+1)"
+        ]
+      },
+      "posts_written": 2,
+      "selected": [
+        "hn-50955262",
+        "hf-papers-2612.25928"
+      ],
+      "ts": "2026-12-20T14:13:44Z",
+      "window": "morning"
     }
   ]
 }
