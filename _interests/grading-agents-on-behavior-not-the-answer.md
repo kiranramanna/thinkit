@@ -124,6 +124,18 @@ entries:
       Strongest datapoint yet that the failure is behavioral, not just a
       wrong result.
 
+  - date: 2026-12-20
+    kind: post
+    post: scoring-how-agents-justify-claims-not-just-the-answer
+    why: >
+      Extends the thesis to open-ended research: Codar-Bio-Bench scores
+      how an agent justifies claims when there is no single right answer
+      - checking figures against their sources and quotes against
+      execution logs - and finds aggregate scores alone can't prove the
+      agent did the validation it claimed (only 95 of 160 runs strict-
+      pass despite 120 scoring >=70). Another benchmark saying: grade
+      the evidence and the process, not the answer.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.
