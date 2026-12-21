@@ -117,6 +117,15 @@ entries:
       violation would cost you an incident, it was never a rule, it was
       deterministic code you hadn't written yet.
 
+  - date: 2026-12-21
+    kind: post
+    post: when-the-bug-lives-in-the-harness-not-the-model
+    why: >
+      Extends the case from proving individual tool calls to proving the
+      runtime that sequences them: vHarness formally verifies the
+      harness's async-safety kernel, catching mis-paired tool results
+      and post-cancellation tool calls that burn tokens or mutate files.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.

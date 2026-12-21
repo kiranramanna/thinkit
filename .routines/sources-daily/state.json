@@ -1,11 +1,6 @@
 {
-  "last_pruned_ts": "2026-12-21T03:05:42Z",
+  "last_pruned_ts": "2026-12-21T14:05:29Z",
   "published_urls": {
-    "https://api-docs.deepseek.com/zh-cn/updates": {
-      "published_at": "2026-12-14T14:05:02Z",
-      "source": "hn",
-      "source_id": "50889013"
-    },
     "https://arxiv.org/abs/2612.03355": {
       "published_at": "2026-12-15T03:05:19Z",
       "source": "hf-papers",
@@ -16,15 +11,15 @@
       "source": "hf-papers",
       "source_id": "2612.11568"
     },
-    "https://arxiv.org/abs/2612.12533": {
-      "published_at": "2026-12-14T14:05:02Z",
-      "source": "hf-papers",
-      "source_id": "2612.12533"
-    },
     "https://arxiv.org/abs/2612.18082": {
       "published_at": "2026-12-15T14:05:22Z",
       "source": "hf-papers",
       "source_id": "2612.18082"
+    },
+    "https://arxiv.org/abs/2612.20556": {
+      "published_at": "2026-12-21T14:05:29Z",
+      "source": "hf-papers",
+      "source_id": "2612.20556"
     },
     "https://arxiv.org/abs/2612.21234": {
       "published_at": "2026-12-15T14:05:22Z",
@@ -120,6 +115,11 @@
       "published_at": "2026-12-19T03:05:34Z",
       "source": "hn",
       "source_id": "50953208"
+    },
+    "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": {
+      "published_at": "2026-12-21T14:05:29Z",
+      "source": "hn",
+      "source_id": "50982847"
     },
     "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html": {
       "published_at": "2026-12-21T03:05:42Z",
@@ -5667,6 +5667,30 @@
       ],
       "ts": "2026-12-21T03:05:42Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 53,
+      "eligible_per_source": {
+        "hf-papers": 26,
+        "hn": 24,
+        "lobsters": 3
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": [
+          "agent-guardrails-as-code (+1)"
+        ]
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.20556",
+        "hn-50982847"
+      ],
+      "ts": "2026-12-21T14:05:29Z",
+      "window": "morning"
     }
   ]
 }
