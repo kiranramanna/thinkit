@@ -70,6 +70,16 @@ entries:
       streaming the rest, turning VRAM from a hard ceiling into a cache-
       hit-rate problem.
 
+  - date: 2026-12-21
+    kind: post
+    post: mistral-5s-real-story-is-hybrid-attention-not-the-score
+    why: >
+      Returns to Mistral 5 from the architecture side: the hybrid
+      linear/softmax attention is what buys the efficiency that makes
+      these models run locally. Complicates the thesis with the catch
+      that the modified license gates enterprise self-hosting behind a
+      $1B-revenue wall.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.

@@ -124,6 +124,16 @@ entries:
       Strongest datapoint yet that the failure is behavioral, not just a
       wrong result.
 
+  - date: 2026-12-21
+    kind: post
+    post: when-your-agent-leaves-the-greenhouse-it-falls-over
+    why: >
+      TwinEnv-Bench carries the case into the environment: nine models
+      that pass 99% in a clean sandbox collapse to 48% once one host
+      variable shifts, and the headline pass rate hides that the agent
+      never adapted. Adds that the obvious harness-prompt patch is
+      brittle and has to be internalized into the policy instead.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.

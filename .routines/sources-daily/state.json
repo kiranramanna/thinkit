@@ -1,11 +1,6 @@
 {
-  "last_pruned_ts": "2026-12-20T03:09:28Z",
+  "last_pruned_ts": "2026-12-21T03:05:42Z",
   "published_urls": {
-    "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models": {
-      "published_at": "2026-12-14T03:05:15Z",
-      "source": "hn",
-      "source_id": "50872677"
-    },
     "https://api-docs.deepseek.com/zh-cn/updates": {
       "published_at": "2026-12-14T14:05:02Z",
       "source": "hn",
@@ -15,11 +10,6 @@
       "published_at": "2026-12-15T03:05:19Z",
       "source": "hf-papers",
       "source_id": "2612.03355"
-    },
-    "https://arxiv.org/abs/2612.07307": {
-      "published_at": "2026-12-13T14:05:03Z",
-      "source": "hf-papers",
-      "source_id": "2612.07307"
     },
     "https://arxiv.org/abs/2612.11568": {
       "published_at": "2026-12-17T14:05:10Z",
@@ -86,6 +76,11 @@
       "source": "hf-papers",
       "source_id": "2612.28290"
     },
+    "https://arxiv.org/abs/2612.28863": {
+      "published_at": "2026-12-21T03:05:42Z",
+      "source": "hf-papers",
+      "source_id": "2612.28863"
+    },
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": {
       "published_at": "2026-12-16T03:09:53Z",
       "source": "hn",
@@ -116,11 +111,6 @@
       "source": "hn",
       "source_id": "50940325"
     },
-    "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models": {
-      "published_at": "2026-12-14T03:05:15Z",
-      "source": "hn",
-      "source_id": "50869724"
-    },
     "https://news.ycombinator.com/item?id=50968353": {
       "published_at": "2026-12-20T03:09:28Z",
       "source": "hn",
@@ -130,6 +120,11 @@
       "published_at": "2026-12-19T03:05:34Z",
       "source": "hn",
       "source_id": "50953208"
+    },
+    "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html": {
+      "published_at": "2026-12-21T03:05:42Z",
+      "source": "hn",
+      "source_id": "50952276"
     }
   },
   "runs": [
@@ -5646,6 +5641,31 @@
         "hn-50968353"
       ],
       "ts": "2026-12-20T03:09:28Z",
+      "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 56,
+      "eligible_per_source": {
+        "hf-papers": 27,
+        "hn": 26,
+        "lobsters": 3
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": [
+          "grading-agents-on-behavior-not-the-answer (+1)",
+          "good-enough-local-models (+1)"
+        ]
+      },
+      "posts_written": 2,
+      "selected": [
+        "hn-50952276",
+        "hf-papers-2612.28863"
+      ],
+      "ts": "2026-12-21T03:05:42Z",
       "window": "evening"
     }
   ]
