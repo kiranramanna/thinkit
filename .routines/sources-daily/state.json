@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-22T03:05:36Z",
+  "last_pruned_ts": "2026-12-22T14:05:44Z",
   "published_urls": {
     "https://andonlabs.com/evals/vending-bench-3": {
       "published_at": "2026-12-22T03:05:36Z",
@@ -11,20 +11,10 @@
       "source": "hf-papers",
       "source_id": "2612.11568"
     },
-    "https://arxiv.org/abs/2612.18082": {
-      "published_at": "2026-12-15T14:05:22Z",
-      "source": "hf-papers",
-      "source_id": "2612.18082"
-    },
     "https://arxiv.org/abs/2612.20556": {
       "published_at": "2026-12-21T14:05:29Z",
       "source": "hf-papers",
       "source_id": "2612.20556"
-    },
-    "https://arxiv.org/abs/2612.21234": {
-      "published_at": "2026-12-15T14:05:22Z",
-      "source": "hf-papers",
-      "source_id": "2612.21234"
     },
     "https://arxiv.org/abs/2612.21970": {
       "published_at": "2026-12-16T03:09:53Z",
@@ -75,6 +65,16 @@
       "published_at": "2026-12-21T03:05:42Z",
       "source": "hf-papers",
       "source_id": "2612.28863"
+    },
+    "https://arxiv.org/abs/2612.33656": {
+      "published_at": "2026-12-22T14:05:44Z",
+      "source": "hf-papers",
+      "source_id": "2612.33656"
+    },
+    "https://arxiv.org/abs/2612.34628": {
+      "published_at": "2026-12-22T14:05:44Z",
+      "source": "hf-papers",
+      "source_id": "2612.34628"
     },
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": {
       "published_at": "2026-12-16T03:09:53Z",
@@ -5713,6 +5713,28 @@
       ],
       "ts": "2026-12-22T03:05:36Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 53,
+      "eligible_per_source": {
+        "hf-papers": 22,
+        "hn": 26,
+        "lobsters": 5
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": []
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.34628",
+        "hf-papers-2612.33656"
+      ],
+      "ts": "2026-12-22T14:05:44Z",
+      "window": "morning"
     }
   ]
 }
