@@ -1,10 +1,10 @@
 {
-  "last_pruned_ts": "2026-12-21T14:05:29Z",
+  "last_pruned_ts": "2026-12-22T03:05:36Z",
   "published_urls": {
-    "https://arxiv.org/abs/2612.03355": {
-      "published_at": "2026-12-15T03:05:19Z",
-      "source": "hf-papers",
-      "source_id": "2612.03355"
+    "https://andonlabs.com/evals/vending-bench-3": {
+      "published_at": "2026-12-22T03:05:36Z",
+      "source": "hn",
+      "source_id": "50960488"
     },
     "https://arxiv.org/abs/2612.11568": {
       "published_at": "2026-12-17T14:05:10Z",
@@ -91,11 +91,6 @@
       "source": "hn",
       "source_id": "50956530"
     },
-    "https://github.com/gradiated/grad": {
-      "published_at": "2026-12-15T03:05:19Z",
-      "source": "hn",
-      "source_id": "50893397"
-    },
     "https://hamel.dev/blog/posts/benchmarks": {
       "published_at": "2026-12-18T14:05:00Z",
       "source": "hn",
@@ -120,6 +115,11 @@
       "published_at": "2026-12-21T14:05:29Z",
       "source": "hn",
       "source_id": "50982847"
+    },
+    "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer": {
+      "published_at": "2026-12-22T03:05:36Z",
+      "source": "hn",
+      "source_id": "50992330"
     },
     "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html": {
       "published_at": "2026-12-21T03:05:42Z",
@@ -5691,6 +5691,28 @@
       ],
       "ts": "2026-12-21T14:05:29Z",
       "window": "morning"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 49,
+      "eligible_per_source": {
+        "hf-papers": 20,
+        "hn": 25,
+        "lobsters": 4
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": []
+      },
+      "posts_written": 2,
+      "selected": [
+        "hn-50992330",
+        "hn-50960488"
+      ],
+      "ts": "2026-12-22T03:05:36Z",
+      "window": "evening"
     }
   ]
 }
