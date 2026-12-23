@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-23T03:15:24Z",
+  "last_pruned_ts": "2026-12-23T14:11:38Z",
   "published_urls": {
     "https://andonlabs.com/evals/vending-bench-3": {
       "published_at": "2026-12-22T03:05:36Z",
@@ -20,16 +20,6 @@
       "published_at": "2026-12-17T03:04:41Z",
       "source": "hf-papers",
       "source_id": "2612.22634"
-    },
-    "https://arxiv.org/abs/2612.24280": {
-      "published_at": "2026-12-16T14:05:35Z",
-      "source": "hf-papers",
-      "source_id": "2612.24280"
-    },
-    "https://arxiv.org/abs/2612.24625": {
-      "published_at": "2026-12-16T14:05:35Z",
-      "source": "hf-papers",
-      "source_id": "2612.24625"
     },
     "https://arxiv.org/abs/2612.24800": {
       "published_at": "2026-12-17T03:04:41Z",
@@ -61,10 +51,20 @@
       "source": "hf-papers",
       "source_id": "2612.28863"
     },
+    "https://arxiv.org/abs/2612.31265": {
+      "published_at": "2026-12-23T14:11:38Z",
+      "source": "hf-papers",
+      "source_id": "2612.31265"
+    },
     "https://arxiv.org/abs/2612.33656": {
       "published_at": "2026-12-22T14:05:44Z",
       "source": "hf-papers",
       "source_id": "2612.33656"
+    },
+    "https://arxiv.org/abs/2612.34253": {
+      "published_at": "2026-12-23T14:11:38Z",
+      "source": "hf-papers",
+      "source_id": "2612.34253"
     },
     "https://arxiv.org/abs/2612.34628": {
       "published_at": "2026-12-22T14:05:44Z",
@@ -5757,6 +5757,28 @@
       ],
       "ts": "2026-12-23T03:15:24Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 56,
+      "eligible_per_source": {
+        "hf-papers": 28,
+        "hn": 23,
+        "lobsters": 5
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": []
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.31265",
+        "hf-papers-2612.34253"
+      ],
+      "ts": "2026-12-23T14:11:38Z",
+      "window": "morning"
     }
   ]
 }
