@@ -1,15 +1,10 @@
 {
-  "last_pruned_ts": "2026-12-24T04:05:15Z",
+  "last_pruned_ts": "2026-12-24T15:10:56Z",
   "published_urls": {
     "https://andonlabs.com/evals/vending-bench-3": {
       "published_at": "2026-12-22T03:05:36Z",
       "source": "hn",
       "source_id": "50960488"
-    },
-    "https://arxiv.org/abs/2612.11568": {
-      "published_at": "2026-12-17T14:05:10Z",
-      "source": "hf-papers",
-      "source_id": "2612.11568"
     },
     "https://arxiv.org/abs/2612.20556": {
       "published_at": "2026-12-21T14:05:29Z",
@@ -71,10 +66,15 @@
       "source": "hf-papers",
       "source_id": "2612.36354"
     },
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1": {
-      "published_at": "2026-12-17T14:05:10Z",
-      "source": "hn",
-      "source_id": "50925298"
+    "https://arxiv.org/abs/2612.37536": {
+      "published_at": "2026-12-24T15:10:56Z",
+      "source": "hf-papers",
+      "source_id": "2612.37536"
+    },
+    "https://arxiv.org/abs/2612.38896": {
+      "published_at": "2026-12-24T15:10:56Z",
+      "source": "hf-papers",
+      "source_id": "2612.38896"
     },
     "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": {
       "published_at": "2026-12-24T04:05:15Z",
@@ -5801,6 +5801,30 @@
       ],
       "ts": "2026-12-24T04:05:15Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 59,
+      "eligible_per_source": {
+        "hf-papers": 27,
+        "hn": 28,
+        "lobsters": 4
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": [
+          "agent-memory-is-overrated (+1)"
+        ]
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.38896",
+        "hf-papers-2612.37536"
+      ],
+      "ts": "2026-12-24T15:10:56Z",
+      "window": "morning"
     }
   ]
 }
