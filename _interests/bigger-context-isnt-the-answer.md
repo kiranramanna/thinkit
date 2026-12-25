@@ -89,6 +89,19 @@ entries:
       showing the model a projection, cutting the cost of re-deriving
       state from the transcript each step.
 
+  - date: 2026-12-25
+    kind: post
+    post: when-a-handoff-quietly-rewrites-the-agents-task
+    why: >
+      Extends the case from the write side: even state deliberately
+      carried forward in natural language gets reshaped. 16.8% of
+      single-step handoffs silently flip a claim's status (a requirement
+      becomes a suggestion), and agents reverse 32.7% of their own full-
+      record decisions even when every topic is still recoverable. The
+      thread's prescription to keep records rather than prose summaries
+      now has the failure data to back it: a natural-language handoff is
+      itself a lossy compaction, not a safe record.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.

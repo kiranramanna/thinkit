@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-25T04:05:29Z",
+  "last_pruned_ts": "2026-12-25T15:08:25Z",
   "published_urls": {
     "https://andonlabs.com/evals/vending-bench-3": {
       "published_at": "2026-12-22T03:05:36Z",
@@ -20,11 +20,6 @@
       "published_at": "2026-12-19T03:05:34Z",
       "source": "hf-papers",
       "source_id": "2612.28028"
-    },
-    "https://arxiv.org/abs/2612.28044": {
-      "published_at": "2026-12-18T14:05:00Z",
-      "source": "hf-papers",
-      "source_id": "2612.28044"
     },
     "https://arxiv.org/abs/2612.28290": {
       "published_at": "2026-12-19T14:08:30Z",
@@ -86,6 +81,16 @@
       "source": "hf-papers",
       "source_id": "2612.39625"
     },
+    "https://arxiv.org/abs/2612.40097": {
+      "published_at": "2026-12-25T15:08:25Z",
+      "source": "hf-papers",
+      "source_id": "2612.40097"
+    },
+    "https://arxiv.org/abs/2612.40502": {
+      "published_at": "2026-12-25T15:08:25Z",
+      "source": "hf-papers",
+      "source_id": "2612.40502"
+    },
     "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": {
       "published_at": "2026-12-24T04:05:15Z",
       "source": "hn",
@@ -95,11 +100,6 @@
       "published_at": "2026-12-19T14:08:30Z",
       "source": "hn",
       "source_id": "50956530"
-    },
-    "https://hamel.dev/blog/posts/benchmarks": {
-      "published_at": "2026-12-18T14:05:00Z",
-      "source": "hn",
-      "source_id": "50948647"
     },
     "https://news.ycombinator.com/item?id=50968353": {
       "published_at": "2026-12-20T03:09:28Z",
@@ -5854,6 +5854,30 @@
       ],
       "ts": "2026-12-25T04:05:29Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 50,
+      "eligible_per_source": {
+        "hf-papers": 27,
+        "hn": 21,
+        "lobsters": 2
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": [
+          "bigger-context-isnt-the-answer (+1)"
+        ]
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.40502",
+        "hf-papers-2612.40097"
+      ],
+      "ts": "2026-12-25T15:08:25Z",
+      "window": "morning"
     }
   ]
 }
