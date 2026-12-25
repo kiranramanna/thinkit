@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-24T15:10:56Z",
+  "last_pruned_ts": "2026-12-25T04:05:29Z",
   "published_urls": {
     "https://andonlabs.com/evals/vending-bench-3": {
       "published_at": "2026-12-22T03:05:36Z",
@@ -71,10 +71,20 @@
       "source": "hf-papers",
       "source_id": "2612.37536"
     },
+    "https://arxiv.org/abs/2612.38570": {
+      "published_at": "2026-12-25T04:05:29Z",
+      "source": "hf-papers",
+      "source_id": "2612.38570"
+    },
     "https://arxiv.org/abs/2612.38896": {
       "published_at": "2026-12-24T15:10:56Z",
       "source": "hf-papers",
       "source_id": "2612.38896"
+    },
+    "https://arxiv.org/abs/2612.39625": {
+      "published_at": "2026-12-25T04:05:29Z",
+      "source": "hf-papers",
+      "source_id": "2612.39625"
     },
     "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": {
       "published_at": "2026-12-24T04:05:15Z",
@@ -90,11 +100,6 @@
       "published_at": "2026-12-18T14:05:00Z",
       "source": "hn",
       "source_id": "50948647"
-    },
-    "https://mistral.ai/news/mistral-5": {
-      "published_at": "2026-12-18T03:05:28Z",
-      "source": "hn",
-      "source_id": "50940325"
     },
     "https://news.ycombinator.com/item?id=50968353": {
       "published_at": "2026-12-20T03:09:28Z",
@@ -5825,6 +5830,30 @@
       ],
       "ts": "2026-12-24T15:10:56Z",
       "window": "morning"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 55,
+      "eligible_per_source": {
+        "hf-papers": 25,
+        "hn": 28,
+        "lobsters": 2
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": [
+          "agent-memory-is-overrated (+1)"
+        ]
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.38570",
+        "hf-papers-2612.39625"
+      ],
+      "ts": "2026-12-25T04:05:29Z",
+      "window": "evening"
     }
   ]
 }

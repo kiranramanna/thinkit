@@ -91,6 +91,16 @@ entries:
       quality-versus-efficiency modes make 'do memory better' an ops
       decision rather than a prompt you tune by feel.
 
+  - date: 2026-12-25
+    kind: post
+    post: when-agent-memory-should-be-code-not-context
+    why: >
+      Carries the thread's prescriptive turn further: MemAP agrees
+      context-pasted memory stays merely advisory, then shows executing
+      stored experience as a program beats contextual reuse, reaching
+      twice A-MEM's Hit@5 at the largest scale tested. The 'memory as
+      code' answer to the running case against context-dumped memory.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.
