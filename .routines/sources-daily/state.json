@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-25T15:08:25Z",
+  "last_pruned_ts": "2026-12-26T04:05:44Z",
   "published_urls": {
     "https://andonlabs.com/evals/vending-bench-3": {
       "published_at": "2026-12-22T03:05:36Z",
@@ -15,11 +15,6 @@
       "published_at": "2026-12-20T03:09:28Z",
       "source": "hf-papers",
       "source_id": "2612.25628"
-    },
-    "https://arxiv.org/abs/2612.28028": {
-      "published_at": "2026-12-19T03:05:34Z",
-      "source": "hf-papers",
-      "source_id": "2612.28028"
     },
     "https://arxiv.org/abs/2612.28290": {
       "published_at": "2026-12-19T14:08:30Z",
@@ -66,6 +61,11 @@
       "source": "hf-papers",
       "source_id": "2612.37536"
     },
+    "https://arxiv.org/abs/2612.37946": {
+      "published_at": "2026-12-26T04:05:44Z",
+      "source": "hf-papers",
+      "source_id": "2612.37946"
+    },
     "https://arxiv.org/abs/2612.38570": {
       "published_at": "2026-12-25T04:05:29Z",
       "source": "hf-papers",
@@ -91,6 +91,11 @@
       "source": "hf-papers",
       "source_id": "2612.40502"
     },
+    "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp": {
+      "published_at": "2026-12-26T04:05:44Z",
+      "source": "hn",
+      "source_id": "51051727"
+    },
     "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": {
       "published_at": "2026-12-24T04:05:15Z",
       "source": "hn",
@@ -105,11 +110,6 @@
       "published_at": "2026-12-20T03:09:28Z",
       "source": "hn",
       "source_id": "50968353"
-    },
-    "https://openai.com/index/introducing-gpt-live-1-2": {
-      "published_at": "2026-12-19T03:05:34Z",
-      "source": "hn",
-      "source_id": "50953208"
     },
     "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": {
       "published_at": "2026-12-21T14:05:29Z",
@@ -5878,6 +5878,30 @@
       ],
       "ts": "2026-12-25T15:08:25Z",
       "window": "morning"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 62,
+      "eligible_per_source": {
+        "hf-papers": 31,
+        "hn": 26,
+        "lobsters": 5
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": [
+          "agent-guardrails-as-code (+1)"
+        ]
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.37946",
+        "hn-51051727"
+      ],
+      "ts": "2026-12-26T04:05:44Z",
+      "window": "evening"
     }
   ]
 }

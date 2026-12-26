@@ -126,6 +126,17 @@ entries:
       harness's async-safety kernel, catching mis-paired tool results
       and post-cancellation tool calls that burn tokens or mutate files.
 
+  - date: 2026-12-26
+    kind: post
+    post: when-agent-to-agent-trust-becomes-the-attack-surface
+    why: >
+      Extends the story into multi-agent systems: the single-agent IFC
+      defenses this series admired (FIDES, CaMeL) break down once data
+      crosses an agent boundary and loses its untrusted label. The fix
+      carries taint across boundaries with a schema-enforcing gate — a
+      guardrail that holds independent of the model, exactly the thread
+      running through the series.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.
