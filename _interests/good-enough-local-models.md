@@ -80,6 +80,15 @@ entries:
       that the modified license gates enterprise self-hosting behind a
       $1B-revenue wall.
 
+  - date: 2026-12-27
+    kind: post
+    post: frontier-on-a-laptop-depends-entirely-on-your-workload
+    why: >
+      The first hard quantification of the gap this story had been
+      asserting: Epoch pegs the open-vs-frontier lag at ~11 months, but
+      adds the nuance the thesis had glossed over, that the lag is
+      workload-dependent (coding close, factual recall far behind).
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.

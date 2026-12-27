@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-26T15:08:41Z",
+  "last_pruned_ts": "2026-12-27T04:11:21Z",
   "published_urls": {
     "https://andonlabs.com/evals/vending-bench-3": {
       "published_at": "2026-12-22T03:05:36Z",
@@ -10,11 +10,6 @@
       "published_at": "2026-12-21T14:05:29Z",
       "source": "hf-papers",
       "source_id": "2612.20556"
-    },
-    "https://arxiv.org/abs/2612.25628": {
-      "published_at": "2026-12-20T03:09:28Z",
-      "source": "hf-papers",
-      "source_id": "2612.25628"
     },
     "https://arxiv.org/abs/2612.28863": {
       "published_at": "2026-12-21T03:05:42Z",
@@ -91,6 +86,11 @@
       "source": "hf-papers",
       "source_id": "2612.40502"
     },
+    "https://arxiv.org/abs/2612.41368": {
+      "published_at": "2026-12-27T04:11:21Z",
+      "source": "hf-papers",
+      "source_id": "2612.41368"
+    },
     "https://arxiv.org/abs/2612.41450": {
       "published_at": "2026-12-26T15:08:41Z",
       "source": "hf-papers",
@@ -106,10 +106,10 @@
       "source": "hn",
       "source_id": "51028083"
     },
-    "https://news.ycombinator.com/item?id=50968353": {
-      "published_at": "2026-12-20T03:09:28Z",
+    "https://epoch.ai/data-insights/laptop-open-models-eci-gap": {
+      "published_at": "2026-12-27T04:11:21Z",
       "source": "hn",
-      "source_id": "50968353"
+      "source_id": "51062875"
     },
     "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": {
       "published_at": "2026-12-21T14:05:29Z",
@@ -5924,6 +5924,30 @@
       ],
       "ts": "2026-12-26T15:08:41Z",
       "window": "morning"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 55,
+      "eligible_per_source": {
+        "hf-papers": 29,
+        "hn": 23,
+        "lobsters": 3
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": [
+          "good-enough-local-models (+1)"
+        ]
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.41368",
+        "hn-51062875"
+      ],
+      "ts": "2026-12-27T04:11:21Z",
+      "window": "evening"
     }
   ]
 }
