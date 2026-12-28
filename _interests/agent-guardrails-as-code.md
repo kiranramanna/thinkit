@@ -137,6 +137,15 @@ entries:
       guardrail that holds independent of the model, exactly the thread
       running through the series.
 
+  - date: 2026-12-28
+    kind: post
+    post: guardrails-that-hand-the-agent-a-way-out
+    why: >
+      The line's turn from blocking to steering: a decidable temporal
+      policy that proves before an action whether a compliant finish is
+      still reachable, and returns corrective feedback — prerequisites,
+      alternative arguments — instead of a bare rejection.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.
