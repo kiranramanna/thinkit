@@ -134,6 +134,17 @@ entries:
       never adapted. Adds that the obvious harness-prompt patch is
       brittle and has to be internalized into the policy instead.
 
+  - date: 2026-12-28
+    kind: post
+    post: your-agent-passed-the-last-turn-not-the-whole-spec
+    why: >
+      Makes the thesis concrete for multi-turn coding agents: a build
+      can pass every final-turn test yet fail an earlier requirement
+      still in force, so grading has to replay the whole request history
+      rather than score the last turn. Also shows it changes the ranking
+      — the top two agents swapped once earlier-requirement tests were
+      added.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.
