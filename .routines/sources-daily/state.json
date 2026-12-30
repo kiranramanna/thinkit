@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-29T15:05:49Z",
+  "last_pruned_ts": "2026-12-30T04:10:00Z",
   "published_urls": {
     "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology": {
       "published_at": "2026-12-27T15:10:53Z",
@@ -20,11 +20,6 @@
       "published_at": "2026-12-23T14:11:38Z",
       "source": "hf-papers",
       "source_id": "2612.34253"
-    },
-    "https://arxiv.org/abs/2612.35428": {
-      "published_at": "2026-12-23T03:15:24Z",
-      "source": "hf-papers",
-      "source_id": "2612.35428"
     },
     "https://arxiv.org/abs/2612.36354": {
       "published_at": "2026-12-24T04:05:15Z",
@@ -111,6 +106,16 @@
       "source": "hf-papers",
       "source_id": "2612.42483"
     },
+    "https://arxiv.org/abs/2612.43788": {
+      "published_at": "2026-12-30T04:10:00Z",
+      "source": "hf-papers",
+      "source_id": "2612.43788"
+    },
+    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment": {
+      "published_at": "2026-12-30T04:10:00Z",
+      "source": "hn",
+      "source_id": "51104011"
+    },
     "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp": {
       "published_at": "2026-12-26T04:05:44Z",
       "source": "hn",
@@ -130,11 +135,6 @@
       "published_at": "2026-12-28T15:10:45Z",
       "source": "hn",
       "source_id": "51086720"
-    },
-    "https://openrouter.ai/blog/announcements/verified-zdr": {
-      "published_at": "2026-12-23T03:15:24Z",
-      "source": "hn",
-      "source_id": "51012951"
     },
     "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10": {
       "published_at": "2026-12-28T04:05:53Z",
@@ -6072,6 +6072,28 @@
       ],
       "ts": "2026-12-29T15:05:49Z",
       "window": "morning"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 58,
+      "eligible_per_source": {
+        "hf-papers": 28,
+        "hn": 28,
+        "lobsters": 2
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": []
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.43788",
+        "hn-51104011"
+      ],
+      "ts": "2026-12-30T04:10:00Z",
+      "window": "evening"
     }
   ]
 }
