@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2026-12-30T15:05:26Z",
+  "last_pruned_ts": "2026-12-31T04:05:02Z",
   "published_urls": {
     "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology": {
       "published_at": "2026-12-27T15:10:53Z",
@@ -10,11 +10,6 @@
       "published_at": "2026-12-26T15:08:41Z",
       "source": "hf-papers",
       "source_id": "2612.31967"
-    },
-    "https://arxiv.org/abs/2612.36354": {
-      "published_at": "2026-12-24T04:05:15Z",
-      "source": "hf-papers",
-      "source_id": "2612.36354"
     },
     "https://arxiv.org/abs/2612.37326": {
       "published_at": "2026-12-27T15:10:53Z",
@@ -96,10 +91,20 @@
       "source": "hf-papers",
       "source_id": "2612.42483"
     },
+    "https://arxiv.org/abs/2612.43785": {
+      "published_at": "2026-12-31T04:05:02Z",
+      "source": "hf-papers",
+      "source_id": "2612.43785"
+    },
     "https://arxiv.org/abs/2612.43788": {
       "published_at": "2026-12-30T04:10:00Z",
       "source": "hf-papers",
       "source_id": "2612.43788"
+    },
+    "https://arxiv.org/abs/2612.43893": {
+      "published_at": "2026-12-31T04:05:02Z",
+      "source": "hf-papers",
+      "source_id": "2612.43893"
     },
     "https://arxiv.org/abs/2612.46239": {
       "published_at": "2026-12-30T15:05:26Z",
@@ -115,11 +120,6 @@
       "published_at": "2026-12-26T04:05:44Z",
       "source": "hn",
       "source_id": "51051727"
-    },
-    "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": {
-      "published_at": "2026-12-24T04:05:15Z",
-      "source": "hn",
-      "source_id": "51028083"
     },
     "https://epoch.ai/data-insights/laptop-open-models-eci-gap": {
       "published_at": "2026-12-27T04:11:21Z",
@@ -6116,6 +6116,30 @@
       ],
       "ts": "2026-12-30T15:05:26Z",
       "window": "morning"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 58,
+      "eligible_per_source": {
+        "hf-papers": 27,
+        "hn": 28,
+        "lobsters": 3
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": [
+          "agent-guardrails-as-code (+1)"
+        ]
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2612.43893",
+        "hf-papers-2612.43785"
+      ],
+      "ts": "2026-12-31T04:05:02Z",
+      "window": "evening"
     }
   ]
 }

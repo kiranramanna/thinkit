@@ -146,6 +146,16 @@ entries:
       still reachable, and returns corrective feedback — prerequisites,
       alternative arguments — instead of a bare rejection.
 
+  - date: 2026-12-31
+    kind: post
+    post: agent-controllability-lives-in-the-harness-not-the-prompt
+    why: >
+      HyperCLOVA X OMNI's own benchmark shows a policy stated only in
+      the prompt reliably governs none of ten models; the team had to
+      build policy enforcement into the running harness. The guardrails-
+      as-code thesis, now with a production operator's numbers behind
+      it.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.
