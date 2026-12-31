@@ -145,6 +145,17 @@ entries:
       — the top two agents swapped once earlier-requirement tests were
       added.
 
+  - date: 2026-12-31
+    kind: post
+    post: when-agents-fail-the-exam-by-not-turning-it-in
+    why: >
+      A late-December frontier-model benchmark (OmniALE) that sharpens
+      the thread: 70.5% of zero scores come from missing deliverables or
+      failed verification gates, not wrong answers, and it grades the
+      produced artifact with host-side verifiers instead of answer-
+      matching, carrying the 'score what the agent did, not what it
+      said' case into professional audio-visual production work.
+
   # routine:append-here — sources-daily inserts new entries above this line.
   # Hand-written entries are safe anywhere in this list; the routine only
   # inserts, and only for posts whose slug is not already present.
