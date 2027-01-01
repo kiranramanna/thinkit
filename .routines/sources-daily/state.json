@@ -1,5 +1,5 @@
 {
-  "last_pruned_ts": "2027-01-01T04:05:41Z",
+  "last_pruned_ts": "2027-01-01T15:05:19Z",
   "published_urls": {
     "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology": {
       "published_at": "2026-12-27T15:10:53Z",
@@ -35,16 +35,6 @@
       "published_at": "2026-12-28T04:05:53Z",
       "source": "hf-papers",
       "source_id": "2612.39241"
-    },
-    "https://arxiv.org/abs/2612.40097": {
-      "published_at": "2026-12-25T15:08:25Z",
-      "source": "hf-papers",
-      "source_id": "2612.40097"
-    },
-    "https://arxiv.org/abs/2612.40502": {
-      "published_at": "2026-12-25T15:08:25Z",
-      "source": "hf-papers",
-      "source_id": "2612.40502"
     },
     "https://arxiv.org/abs/2612.41291": {
       "published_at": "2026-12-28T15:10:45Z",
@@ -95,6 +85,11 @@
       "published_at": "2026-12-30T15:05:26Z",
       "source": "hf-papers",
       "source_id": "2612.46239"
+    },
+    "https://arxiv.org/abs/2612.48151": {
+      "published_at": "2027-01-01T15:05:19Z",
+      "source": "hf-papers",
+      "source_id": "2612.48151"
     },
     "https://arxiv.org/abs/2612.48994": {
       "published_at": "2026-12-31T15:13:41Z",
@@ -6186,6 +6181,31 @@
       ],
       "ts": "2027-01-01T04:05:41Z",
       "window": "evening"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 50,
+      "eligible_per_source": {
+        "hf-papers": 22,
+        "hn": 25,
+        "lobsters": 3
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": []
+      },
+      "posts_written": 1,
+      "selected": [
+        "hf-papers-2612.48151",
+        "hn-51143884"
+      ],
+      "skipped_items": [
+        "hn-51143884 skipped: same-day duplicate of 2027-01-01 evening post on Codex/ChatGPT Desktop git-diff analytics leak (different canonical URL, not caught by URL dedup)"
+      ],
+      "ts": "2027-01-01T15:05:19Z",
+      "window": "morning"
     }
   ]
 }
