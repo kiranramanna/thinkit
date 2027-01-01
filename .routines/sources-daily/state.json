@@ -1,10 +1,15 @@
 {
-  "last_pruned_ts": "2026-12-31T15:13:41Z",
+  "last_pruned_ts": "2027-01-01T04:05:41Z",
   "published_urls": {
     "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology": {
       "published_at": "2026-12-27T15:10:53Z",
       "source": "hn",
       "source_id": "51061657"
+    },
+    "https://arxiv.org/abs/2611.02440": {
+      "published_at": "2027-01-01T04:05:41Z",
+      "source": "hf-papers",
+      "source_id": "2611.02440"
     },
     "https://arxiv.org/abs/2612.31967": {
       "published_at": "2026-12-26T15:08:41Z",
@@ -26,20 +31,10 @@
       "source": "hf-papers",
       "source_id": "2612.37946"
     },
-    "https://arxiv.org/abs/2612.38570": {
-      "published_at": "2026-12-25T04:05:29Z",
-      "source": "hf-papers",
-      "source_id": "2612.38570"
-    },
     "https://arxiv.org/abs/2612.39241": {
       "published_at": "2026-12-28T04:05:53Z",
       "source": "hf-papers",
       "source_id": "2612.39241"
-    },
-    "https://arxiv.org/abs/2612.39625": {
-      "published_at": "2026-12-25T04:05:29Z",
-      "source": "hf-papers",
-      "source_id": "2612.39625"
     },
     "https://arxiv.org/abs/2612.40097": {
       "published_at": "2026-12-25T15:08:25Z",
@@ -125,6 +120,11 @@
       "published_at": "2026-12-28T15:10:45Z",
       "source": "hn",
       "source_id": "51086720"
+    },
+    "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass": {
+      "published_at": "2027-01-01T04:05:41Z",
+      "source": "hn",
+      "source_id": "51133672"
     },
     "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10": {
       "published_at": "2026-12-28T04:05:53Z",
@@ -6164,6 +6164,28 @@
       ],
       "ts": "2026-12-31T15:13:41Z",
       "window": "morning"
+    },
+    {
+      "adapter_errors": [],
+      "eligible_count": 51,
+      "eligible_per_source": {
+        "hf-papers": 26,
+        "hn": 23,
+        "lobsters": 2
+      },
+      "interests": {
+        "created": [],
+        "rejected": 0,
+        "status": "ran",
+        "updated": []
+      },
+      "posts_written": 2,
+      "selected": [
+        "hf-papers-2611.02440",
+        "hn-51133672"
+      ],
+      "ts": "2027-01-01T04:05:41Z",
+      "window": "evening"
     }
   ]
 }
